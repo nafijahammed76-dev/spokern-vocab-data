@@ -1,0 +1,5606 @@
+{
+  "A": [
+    {
+      "root": "Accept",
+      "forms": {
+        "noun": {
+          "w": "acceptance",
+          "p": "একসেপ্টেন্স",
+          "m": "গ্রহণ বা স্বীকৃতি"
+        },
+        "verb": {
+          "w": "accept",
+          "p": "একসেপ্ট",
+          "m": "গ্রহণ করা"
+        },
+        "adj": {
+          "w": "acceptable",
+          "p": "একসেপ্টেবল",
+          "m": "গ্রহণযোগ্য"
+        },
+        "adv": {
+          "w": "acceptably",
+          "p": "একসেপ্টেবলি",
+          "m": "গ্রহণযোগ্যভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He decided to accept the job offer.",
+          "bn": "সে চাকরির প্রস্তাবটি গ্রহণ করার সিদ্ধান্ত নিয়েছে।"
+        },
+        {
+          "en": "Your behavior was not acceptable.",
+          "bn": "তোমার আচরণ গ্রহণযোগ্য ছিল না।"
+        }
+      ]
+    },
+    {
+      "root": "Act",
+      "forms": {
+        "noun": {
+          "w": "action",
+          "p": "অ্যাকশন",
+          "m": "কাজ বা পদক্ষেপ"
+        },
+        "verb": {
+          "w": "act",
+          "p": "অ্যাক্ট",
+          "m": "কাজ করা বা অভিনয় করা"
+        },
+        "adj": {
+          "w": "active",
+          "p": "অ্যাক্টিভ",
+          "m": "সক্রিয়"
+        },
+        "adv": {
+          "w": "actively",
+          "p": "অ্যাক্টিভলি",
+          "m": "সক্রিয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "We must take immediate action.",
+          "bn": "আমাদের অবিলম্বে পদক্ষেপ নিতে হবে।"
+        },
+        {
+          "en": "She participates actively in sports.",
+          "bn": "সে খেলাধুলায় সক্রিয়ভাবে অংশগ্রহণ করে।"
+        }
+      ]
+    },
+    {
+      "root": "Agree",
+      "forms": {
+        "noun": {
+          "w": "agreement",
+          "p": "অ্যাগ্রিমেন্ট",
+          "m": "চুক্তি বা সম্মতি"
+        },
+        "verb": {
+          "w": "agree",
+          "p": "অ্যাগ্রি",
+          "m": "একমত হওয়া"
+        },
+        "adj": {
+          "w": "agreeable",
+          "p": "অ্যাগ্রিয়েবল",
+          "m": "মনোরম বা সম্মত"
+        },
+        "adv": {
+          "w": "agreeably",
+          "p": "অ্যাগ্রিয়েবলি",
+          "m": "মনোরমভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "They signed the agreement yesterday.",
+          "bn": "তারা গতকাল চুক্তিতে স্বাক্ষর করেছে।"
+        },
+        {
+          "en": "I completely agree with your opinion.",
+          "bn": "আমি আপনার মতামতের সাথে সম্পূর্ণ একমত।"
+        }
+      ]
+    },
+    {
+      "root": "Analyze",
+      "forms": {
+        "noun": {
+          "w": "analysis",
+          "p": "অ্যানালিসিস",
+          "m": "বিশ্লেষণ"
+        },
+        "verb": {
+          "w": "analyze",
+          "p": "অ্যানালাইজ",
+          "m": "বিশ্লেষণ করা"
+        },
+        "adj": {
+          "w": "analytical",
+          "p": "অ্যানালিটিক্যাল",
+          "m": "বিশ্লেষণাত্মক"
+        },
+        "adv": {
+          "w": "analytically",
+          "p": "অ্যানালিটিক্যালি",
+          "m": "বিশ্লেষণাত্মকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "We need to analyze the test results.",
+          "bn": "আমাদের পরীক্ষার ফলাফল বিশ্লেষণ করা দরকার।"
+        },
+        {
+          "en": "He has a strong analytical mind.",
+          "bn": "তার একটি শক্তিশালী বিশ্লেষণাত্মক মন রয়েছে।"
+        }
+      ]
+    },
+    {
+      "root": "Apologize",
+      "forms": {
+        "noun": {
+          "w": "apology",
+          "p": "অ্যাপোলজি",
+          "m": "ক্ষমা প্রার্থনা"
+        },
+        "verb": {
+          "w": "apologize",
+          "p": "অ্যাপোলজাইজ",
+          "m": "ক্ষমা চাওয়া"
+        },
+        "adj": {
+          "w": "apologetic",
+          "p": "অ্যাপোলজেটিক",
+          "m": "অনুতপ্ত"
+        },
+        "adv": {
+          "w": "apologetically",
+          "p": "অ্যাপোলজেটিক্যালি",
+          "m": "অনুতাপের সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He offered a sincere apology.",
+          "bn": "সে একটি আন্তরিক ক্ষমা প্রার্থনা করেছে।"
+        },
+        {
+          "en": "You should apologize for your mistake.",
+          "bn": "তোমার ভুলের জন্য ক্ষমা চাওয়া উচিত।"
+        }
+      ]
+    },
+    {
+      "root": "Appear",
+      "forms": {
+        "noun": {
+          "w": "appearance",
+          "p": "অ্যাপিয়ারেন্স",
+          "m": "চেহারা বা উপস্থিতি"
+        },
+        "verb": {
+          "w": "appear",
+          "p": "অ্যাপিয়ার",
+          "m": "উপস্থিত হওয়া বা মনে হওয়া"
+        },
+        "adj": {
+          "w": "apparent",
+          "p": "অ্যাপ্যারেন্ট",
+          "m": "স্পষ্ট বা দৃশ্যমান"
+        },
+        "adv": {
+          "w": "apparently",
+          "p": "অ্যাপ্যারেন্টলি",
+          "m": "দৃশ্যতঃ বা সম্ভবত"
+        }
+      },
+      "examples": [
+        {
+          "en": "His sudden appearance surprised everyone.",
+          "bn": "তার হঠাৎ উপস্থিতি সবাইকে অবাক করেছে।"
+        },
+        {
+          "en": "It is apparent that he is telling the truth.",
+          "bn": "এটি স্পষ্ট যে সে সত্য বলছে।"
+        }
+      ]
+    },
+    {
+      "root": "Attract",
+      "forms": {
+        "noun": {
+          "w": "attraction",
+          "p": "অ্যাট্রাকশন",
+          "m": "আকর্ষণ"
+        },
+        "verb": {
+          "w": "attract",
+          "p": "অ্যাট্র্যাক্ট",
+          "m": "আকর্ষণ করা"
+        },
+        "adj": {
+          "w": "attractive",
+          "p": "অ্যাট্র্যাক্টিভ",
+          "m": "আকর্ষণীয়"
+        },
+        "adv": {
+          "w": "attractively",
+          "p": "অ্যাট্র্যাক্টিভলি",
+          "m": "আকর্ষণীয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The flowers attract many bees.",
+          "bn": "ফুলগুলো অনেক মৌমাছিকে আকর্ষণ করে।"
+        },
+        {
+          "en": "She wore an attractive dress.",
+          "bn": "সে একটি আকর্ষণীয় পোশাক পরেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Attend",
+      "forms": {
+        "noun": {
+          "w": "attention",
+          "p": "অ্যাটেনশন",
+          "m": "মনোযোগ"
+        },
+        "verb": {
+          "w": "attend",
+          "p": "অ্যাটেন্ড",
+          "m": "উপস্থিত থাকা বা মনোযোগ দেওয়া"
+        },
+        "adj": {
+          "w": "attentive",
+          "p": "অ্যাটেন্টিভ",
+          "m": "মনোযোগী"
+        },
+        "adv": {
+          "w": "attentively",
+          "p": "অ্যাটেন্টিভলি",
+          "m": "মনোযোগ সহকারে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Pay attention to what the teacher says.",
+          "bn": "শিক্ষক কী বলেন সেদিকে মনোযোগ দাও।"
+        },
+        {
+          "en": "The students listened attentively to the lecture.",
+          "bn": "ছাত্রছাত্রীরা বক্তৃতাটি মনোযোগ সহকারে শুনেছিল।"
+        }
+      ]
+    }
+  ],
+  "K": [
+    {
+      "root": "Knowledge",
+      "forms": {
+        "noun": {
+          "w": "knowledge",
+          "p": "নলেজ",
+          "m": "জ্ঞান"
+        },
+        "verb": {
+          "w": "know",
+          "p": "নো",
+          "m": "জানা"
+        },
+        "adj": {
+          "w": "knowledgeable",
+          "p": "নলেজেবল",
+          "m": "জ্ঞানী"
+        },
+        "adv": {
+          "w": "knowledgeably",
+          "p": "নলেজেবলি",
+          "m": "বিজ্ঞতার সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She has vast knowledge of modern science.",
+          "bn": "আধুনিক বিজ্ঞানে তার ব্যাপক জ্ঞান রয়েছে।"
+        },
+        {
+          "en": "He spoke knowledgeably about the current situation.",
+          "bn": "তিনি বর্তমান পরিস্থিতি সম্পর্কে বিজ্ঞতার সাথে কথা বলেছেন।"
+        }
+      ]
+    },
+    {
+      "root": "Kindness",
+      "forms": {
+        "noun": {
+          "w": "kindness",
+          "p": "কাইন্ডনেস",
+          "m": "দয়া"
+        },
+        "verb": null,
+        "adj": {
+          "w": "kind",
+          "p": "কাইন্ড",
+          "m": "দয়ালু"
+        },
+        "adv": {
+          "w": "kindly",
+          "p": "কাইন্ডলি",
+          "m": "সদয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Always treat everyone with kindness.",
+          "bn": "সবসময় সবার সাথে দয়ার সাথে আচরণ করুন।"
+        },
+        {
+          "en": "She kindly helped the old man cross the street.",
+          "bn": "তিনি সদয়ভাবে বৃদ্ধ লোকটিকে রাস্তা পার হতে সাহায্য করেছিলেন।"
+        }
+      ]
+    },
+    {
+      "root": "Keenness",
+      "forms": {
+        "noun": {
+          "w": "keenness",
+          "p": "কীননেস",
+          "m": "প্রবল আগ্রহ"
+        },
+        "verb": null,
+        "adj": {
+          "w": "keen",
+          "p": "কীন",
+          "m": "আগ্রহী"
+        },
+        "adv": {
+          "w": "keenly",
+          "p": "কীনলি",
+          "m": "তীব্রভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He showed great keenness to learn new skills.",
+          "bn": "নতুন দক্ষতা শেখার জন্য সে প্রবল আগ্রহ দেখিয়েছিল।"
+        },
+        {
+          "en": "She was keenly aware of the upcoming danger.",
+          "bn": "সে আসন্ন বিপদ সম্পর্কে তীব্রভাবে সচেতন ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Knot",
+      "forms": {
+        "noun": {
+          "w": "knot",
+          "p": "নট",
+          "m": "গিঁট"
+        },
+        "verb": {
+          "w": "knot",
+          "p": "নট",
+          "m": "গিঁট বাঁধা"
+        },
+        "adj": {
+          "w": "knotty",
+          "p": "নটি",
+          "m": "জটিল"
+        },
+        "adv": null
+      },
+      "examples": [
+        {
+          "en": "He tied a tight knot in the rope.",
+          "bn": "সে দড়িতে একটি শক্ত গিঁট বেঁধেছিল।"
+        },
+        {
+          "en": "They are trying to solve a knotty issue.",
+          "bn": "তারা একটি জটিল সমস্যা সমাধানের চেষ্টা করছে।"
+        }
+      ]
+    },
+    {
+      "root": "Knight",
+      "forms": {
+        "noun": {
+          "w": "knight",
+          "p": "নাইট",
+          "m": "বীর যোদ্ধা"
+        },
+        "verb": {
+          "w": "knight",
+          "p": "নাইট",
+          "m": "নাইট উপাধি দেওয়া"
+        },
+        "adj": {
+          "w": "knightly",
+          "p": "নাইটলি",
+          "m": "বীরত্বপূর্ণ"
+        },
+        "adv": {
+          "w": "knightly",
+          "p": "নাইটলি",
+          "m": "বীরত্বের সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The king decided to knight the loyal soldier.",
+          "bn": "রাজা বিশ্বস্ত সৈনিককে নাইট উপাধিতে ভূষিত করার সিদ্ধান্ত নেন।"
+        },
+        {
+          "en": "He behaved in a knightly manner towards everyone.",
+          "bn": "সে সবার প্রতি বীরত্বপূর্ণ আচরণ করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Kidnap",
+      "forms": {
+        "noun": {
+          "w": "kidnapping",
+          "p": "কিডন্যাপিং",
+          "m": "অপহরণ"
+        },
+        "verb": {
+          "w": "kidnap",
+          "p": "কিডন্যাপ",
+          "m": " অপহরণ করা"
+        },
+        "adj": {
+          "w": "kidnapped",
+          "p": "কিডন্যাপড",
+          "m": "অপহৃত"
+        },
+        "adv": null
+      },
+      "examples": [
+        {
+          "en": "The police foiled the kidnapping plot.",
+          "bn": "পুলিশ অপহরণের চক্রান্ত নস্যাৎ করে দিয়েছে।"
+        },
+        {
+          "en": "The criminal tried to kidnap the child.",
+          "bn": "অপরাধী শিশুটিকে অপহরণ করার চেষ্টা করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Kill",
+      "forms": {
+        "noun": {
+          "w": "killer",
+          "p": "কিলার",
+          "m": "ঘাতক"
+        },
+        "verb": {
+          "w": "kill",
+          "p": "কিল",
+          "m": "হত্যা করা"
+        },
+        "adj": {
+          "w": "killing",
+          "p": "কিলিং",
+          "m": "মারাত্মক"
+        },
+        "adv": {
+          "w": "killingly",
+          "p": "কিলিংলি",
+          "m": "মারাত্মকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The police arrested the killer yesterday.",
+          "bn": "পুলিশ গতকাল ঘাতককে গ্রেপ্তার করেছে।"
+        },
+        {
+          "en": "Smoking can kill you prematurely.",
+          "bn": "ধূমপান আপনাকে অকালেই হত্যা করতে পারে।"
+        }
+      ]
+    },
+    {
+      "root": "Kindle",
+      "forms": {
+        "noun": {
+          "w": "kindling",
+          "p": "কিন্ডলিং",
+          "m": "জ্বালানি কাঠ"
+        },
+        "verb": {
+          "w": "kindle",
+          "p": "কিন্ডল",
+          "m": "আগুন প্রজ্জ্বলিত করা"
+        },
+        "adj": {
+          "w": "kindled",
+          "p": "কিন্ডলড",
+          "m": "প্রজ্বলিত"
+        },
+        "adv": null
+      },
+      "examples": [
+        {
+          "en": "They gathered kindling for the campfire.",
+          "bn": "তারা ক্যাম্পফায়ারের জন্য জ্বালানি কাঠ সংগ্রহ করেছিল।"
+        },
+        {
+          "en": "Her inspirational speech kindled hope in their hearts.",
+          "bn": "তার অনুপ্রেরণামূলক বক্তব্য তাদের হৃদয়ে আশার আগুন জ্বালিয়েছিল।"
+        }
+      ]
+    }
+  ],
+  "L": [
+    {
+      "root": "Laugh",
+      "forms": {
+        "noun": {
+          "w": "laughter",
+          "p": "লাফটার",
+          "m": "হাসি"
+        },
+        "verb": {
+          "w": "laugh",
+          "p": "লাফ",
+          "m": "হাসা"
+        },
+        "adj": {
+          "w": "laughable",
+          "p": "লাফেবল",
+          "m": "হাস্যাস্পদ"
+        },
+        "adv": {
+          "w": "laughably",
+          "p": "লাফেবলি",
+          "m": "হাস্যাস্পদভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Her loud laughter filled the room.",
+          "bn": "তার উচ্চস্বরে হাসি পুরো ঘর ভরিয়ে দিল।"
+        },
+        {
+          "en": "Don't laugh at others.",
+          "bn": "অন্যদের দেখে হেসো না।"
+        },
+        {
+          "en": "The excuse he gave was laughable.",
+          "bn": "তার দেওয়া অজুহাতটি ছিল হাস্যাস্পদ।"
+        }
+      ]
+    },
+    {
+      "root": "Legal",
+      "forms": {
+        "noun": {
+          "w": "legality",
+          "p": "লিগ্যালিটি",
+          "m": "বৈধতা"
+        },
+        "verb": {
+          "w": "legalize",
+          "p": "লিগ্যালাইজ",
+          "m": "বৈধ করা"
+        },
+        "adj": {
+          "w": "legal",
+          "p": "লিগ্যাল",
+          "m": "আইনগত"
+        },
+        "adv": {
+          "w": "legally",
+          "p": "লিগ্যালি",
+          "m": "আইনগতভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "They questioned the legality of the decision.",
+          "bn": "তারা সিদ্ধান্তটির বৈধতা নিয়ে প্রশ্ন তুলেছিল।"
+        },
+        {
+          "en": "You should seek legal advice before signing.",
+          "bn": "স্বাক্ষর করার আগে তোমার আইনগত পরামর্শ নেওয়া উচিত।"
+        }
+      ]
+    },
+    {
+      "root": "Light",
+      "forms": {
+        "noun": {
+          "w": "light",
+          "p": "লাইট",
+          "m": "আলো"
+        },
+        "verb": {
+          "w": "light",
+          "p": "লাইট",
+          "m": "জ্বালানো"
+        },
+        "adj": {
+          "w": "light",
+          "p": "লাইট",
+          "m": "হালকা"
+        },
+        "adv": {
+          "w": "lightly",
+          "p": "লাইটলি",
+          "m": "হালকাভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Please turn on the light.",
+          "bn": "দয়া করে আলোটি জ্বালাও।"
+        },
+        {
+          "en": "She touched his shoulder lightly.",
+          "bn": "সে তার কাঁধ হালকাভাবে স্পর্শ করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Limit",
+      "forms": {
+        "noun": {
+          "w": "limitation",
+          "p": "লিমিটেশন",
+          "m": "সীমাবদ্ধতা"
+        },
+        "verb": {
+          "w": "limit",
+          "p": "লিমিট",
+          "m": "সীমিত করা"
+        },
+        "adj": {
+          "w": "limited",
+          "p": "লিমিটেড",
+          "m": "সীমিত"
+        },
+        "adv": {
+          "w": "limitlessly",
+          "p": "লিমিটলেসলি",
+          "m": "অসীমভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Everyone has some limitations.",
+          "bn": "সবারই কিছু সীমাবদ্ধতা থাকে।"
+        },
+        {
+          "en": "We must limit our monthly expenses.",
+          "bn": "আমাদের মাসিক খরচ সীমিত করতে হবে।"
+        }
+      ]
+    },
+    {
+      "root": "Live",
+      "forms": {
+        "noun": {
+          "w": "liveliness",
+          "p": "লাইভলিনেস",
+          "m": "প্রাণবন্ততা"
+        },
+        "verb": {
+          "w": "live",
+          "p": "লাইভ",
+          "m": "বাস করা"
+        },
+        "adj": {
+          "w": "lively",
+          "p": "লাইভলি",
+          "m": "প্রাণবন্ত"
+        },
+        "adv": {
+          "w": "lively",
+          "p": "লাইভলি",
+          "m": "প্রাণবন্তভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "They live in a beautiful small town.",
+          "bn": "তারা একটি সুন্দর ছোট শহরে বাস করে।"
+        },
+        {
+          "en": "She has a lively personality.",
+          "bn": "তার একটি প্রাণবন্ত ব্যক্তিত্ব রয়েছে।"
+        }
+      ]
+    },
+    {
+      "root": "Locate",
+      "forms": {
+        "noun": {
+          "w": "location",
+          "p": "লোকেশ্‌ন",
+          "m": "অবস্থান"
+        },
+        "verb": {
+          "w": "locate",
+          "p": "লোকেট",
+          "m": "অবস্থান চিহ্নিত করা"
+        },
+        "adj": {
+          "w": "local",
+          "p": "লোকাল",
+          "m": "স্থানীয়"
+        },
+        "adv": {
+          "w": "locally",
+          "p": "লোকালি",
+          "m": "স্থানীয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "This is a great location for a shop.",
+          "bn": "দোকানের জন্য এটি একটি চমৎকার অবস্থান।"
+        },
+        {
+          "en": "They buy their fresh vegetables locally.",
+          "bn": "তারা তাদের তাজা শাকসবজি স্থানীয়ভাবে কেনে।"
+        }
+      ]
+    },
+    {
+      "root": "Love",
+      "forms": {
+        "noun": {
+          "w": "love",
+          "p": "লাভ",
+          "m": "ভালোবাসা"
+        },
+        "verb": {
+          "w": "love",
+          "p": "লাভ",
+          "m": "ভালোবাসা"
+        },
+        "adj": {
+          "w": "loving",
+          "p": "লাভিং",
+          "m": "স্নেহশীল"
+        },
+        "adv": {
+          "w": "lovingly",
+          "p": "লাভিংলি",
+          "m": "পরম স্নেহে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Parents love their children unconditionally.",
+          "bn": "বাবা-মা তাদের সন্তানদের শর্তহীনভাবে ভালোবাসেন।"
+        },
+        {
+          "en": "She looked at her baby lovingly.",
+          "bn": "সে পরম স্নেহে তার শিশুর দিকে তাকাল।"
+        }
+      ]
+    },
+    {
+      "root": "Loyal",
+      "forms": {
+        "noun": {
+          "w": "loyalty",
+          "p": "লয়েলটি",
+          "m": "আনুগত্য"
+        },
+        "verb": null,
+        "adj": {
+          "w": "loyal",
+          "p": "লয়েল",
+          "m": "অনুগত"
+        },
+        "adv": {
+          "w": "loyally",
+          "p": "লয়েললি",
+          "m": "অনুগতভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "His loyalty to the company is commendable.",
+          "bn": "কোম্পানির প্রতি তার আনুগত্য প্রশংসনীয়।"
+        },
+        {
+          "en": "A dog is a very loyal animal.",
+          "bn": "কুকুর খুব অনুগত একটি প্রাণী।"
+        }
+      ]
+    },
+    {
+      "root": "Liberate",
+      "forms": {
+        "noun": {
+          "w": "liberation",
+          "p": "লিবারেশন",
+          "m": "মুক্তি"
+        },
+        "verb": {
+          "w": "liberate",
+          "p": "লিবারেট",
+          "m": "মুক্ত করা"
+        },
+        "adj": {
+          "w": "liberal",
+          "p": "লিবারেল",
+          "m": "উদার"
+        },
+        "adv": {
+          "w": "liberally",
+          "p": "লিবারেলি",
+          "m": "উদারভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The soldiers came to liberate the country.",
+          "bn": "সৈনিকরা দেশটিকে মুক্ত করতে এসেছিল।"
+        },
+        {
+          "en": "They celebrated their nation's liberation.",
+          "bn": "তারা তাদের জাতির মুক্তি উদযাপন করেছে।"
+        }
+      ]
+    },
+    {
+      "root": "Length",
+      "forms": {
+        "noun": {
+          "w": "length",
+          "p": "লেংথ",
+          "m": "দৈর্ঘ্য"
+        },
+        "verb": {
+          "w": "lengthen",
+          "p": "লেংদেন",
+          "m": "দীর্ঘ করা"
+        },
+        "adj": {
+          "w": "lengthy",
+          "p": "লেংথি",
+          "m": "দীর্ঘ"
+        },
+        "adv": {
+          "w": "lengthily",
+          "p": "লেংথিলি",
+          "m": "দীর্ঘভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "What is the length of this table?",
+          "bn": "এই টেবিলের দৈর্ঘ্য কত?"
+        },
+        {
+          "en": "The days begin to lengthen in spring.",
+          "bn": "বসন্তকালে দিন দীর্ঘ হতে শুরু করে।"
+        }
+      ]
+    },
+    {
+      "root": "Luxury",
+      "forms": {
+        "noun": {
+          "w": "luxury",
+          "p": "লাক্সারি",
+          "m": "বিলাসিতা"
+        },
+        "verb": {
+          "w": "luxuriate",
+          "p": "লাক্সারিয়েট",
+          "m": "বিলাস করা"
+        },
+        "adj": {
+          "w": "luxurious",
+          "p": "লাক্সারিয়াস",
+          "m": "বিলাসবহুল"
+        },
+        "adv": {
+          "w": "luxuriously",
+          "p": "লাক্সারিয়াসলি",
+          "m": "বিলাসবহুলভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "They stayed at a luxurious hotel.",
+          "bn": "তারা একটি বিলাসবহুল হোটেলে উঠেছিল।"
+        },
+        {
+          "en": "The room was decorated luxuriously.",
+          "bn": "ঘরটি বিলাসবহুলভাবে সাজানো ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Loose",
+      "forms": {
+        "noun": {
+          "w": "looseness",
+          "p": "লুজনেস",
+          "m": "ঢিলেভাব"
+        },
+        "verb": {
+          "w": "loosen",
+          "p": "লুজেন",
+          "m": "ঢিলে করা"
+        },
+        "adj": {
+          "w": "loose",
+          "p": "লুজ",
+          "m": "ঢিলে"
+        },
+        "adv": {
+          "w": "loosely",
+          "p": "লুজলি",
+          "m": "ঢিলেঢালাভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Please loosen your tie.",
+          "bn": "অনুগ্রহ করে আপনার টাই ঢিলে করুন।"
+        },
+        {
+          "en": "He wears loose shirts during summer.",
+          "bn": "সে গরমের দিনে ঢিলে শার্ট পরে।"
+        }
+      ]
+    }
+  ],
+  "B": [
+    {
+      "root": "Beauty",
+      "forms": {
+        "noun": {
+          "w": "beauty",
+          "p": "বিউটি",
+          "m": "সৌন্দর্য"
+        },
+        "verb": {
+          "w": "beautify",
+          "p": "বিউটিফাই",
+          "m": "সুন্দর করা"
+        },
+        "adj": {
+          "w": "beautiful",
+          "p": "বিউটিফুল",
+          "m": "সুন্দর"
+        },
+        "adv": {
+          "w": "beautifully",
+          "p": "বিউটিফুলি",
+          "m": "চমৎকারভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Her home is filled with natural beauty.",
+          "bn": "তার ঘর প্রাকৃতিক সৌন্দর্যে ভরা।"
+        },
+        {
+          "en": "They want to beautify the public garden.",
+          "bn": "তারা সর্বসাধারণের বাগানটি সুন্দর করতে চায়।"
+        },
+        {
+          "en": "She sings beautifully.",
+          "bn": "সে চমৎকারভাবে গান গায়।"
+        }
+      ]
+    },
+    {
+      "root": "Benefit",
+      "forms": {
+        "noun": {
+          "w": "benefit",
+          "p": "বেনিফিট",
+          "m": "উপকার"
+        },
+        "verb": {
+          "w": "benefit",
+          "p": "বেনিফিট",
+          "m": "উপকৃত হওয়া"
+        },
+        "adj": {
+          "w": "beneficial",
+          "p": "বেনিফিশিয়াল",
+          "m": "উপকারী"
+        },
+        "adv": {
+          "w": "beneficially",
+          "p": "বেনিফিশিয়ালি",
+          "m": "লাভজনকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Reading has many long-term benefits.",
+          "bn": "পড়ার অনেক দীর্ঘমেয়াদী উপকার আছে।"
+        },
+        {
+          "en": "Fresh air is beneficial for your health.",
+          "bn": "তাজা বাতাস স্বাস্থ্যের জন্য উপকারী।"
+        }
+      ]
+    },
+    {
+      "root": "Base",
+      "forms": {
+        "noun": {
+          "w": "base",
+          "p": "বেস",
+          "m": "ভিত্তি"
+        },
+        "verb": {
+          "w": "base",
+          "p": "বেস",
+          "m": "ভিত্তি স্থাপন করা"
+        },
+        "adj": {
+          "w": "basic",
+          "p": "বেসিক",
+          "m": "মৌলিক"
+        },
+        "adv": {
+          "w": "basically",
+          "p": "বেসিক্যালি",
+          "m": "মূলত"
+        }
+      },
+      "examples": [
+        {
+          "en": "The building has a solid base.",
+          "bn": "ভবনটির একটি শক্ত ভিত্তি রয়েছে।"
+        },
+        {
+          "en": "Food and shelter are basic human needs.",
+          "bn": "খাদ্য ও আশ্রয় মানুষের মৌলিক চাহিদা।"
+        }
+      ]
+    },
+    {
+      "root": "Brightness",
+      "forms": {
+        "noun": {
+          "w": "brightness",
+          "p": "ব্রাইটনেস",
+          "m": "উজ্জ্বলতা"
+        },
+        "verb": {
+          "w": "brighten",
+          "p": "ব্রাইটেন",
+          "m": "উজ্জ্বল করা"
+        },
+        "adj": {
+          "w": "bright",
+          "p": "ব্রাইট",
+          "m": "উজ্জ্বল"
+        },
+        "adv": {
+          "w": "brightly",
+          "p": "ব্রাইটলি",
+          "m": "উজ্জ্বলভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The sun shines brightly in the summer.",
+          "bn": "গ্রীষ্মকালে সূর্য উজ্জ্বলভাবে আলো দেয়।"
+        },
+        {
+          "en": "Flowers brighten up the entire living room.",
+          "bn": "ফুলগুলো পুরো ড্রয়িং রুমটি উজ্জ্বল করে তোলে।"
+        }
+      ]
+    },
+    {
+      "root": "Belief",
+      "forms": {
+        "noun": {
+          "w": "belief",
+          "p": "বিলিফ",
+          "m": "বিশ্বাস"
+        },
+        "verb": {
+          "w": "believe",
+          "p": "বিলিভ",
+          "m": "বিশ্বাস করা"
+        },
+        "adj": {
+          "w": "believable",
+          "p": "বিলিভেবল",
+          "m": "বিশ্বাসযোগ্য"
+        },
+        "adv": {
+          "w": "believably",
+          "p": "বিলিভেব্লি",
+          "m": "বিশ্বাসযোগ্যভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "I believe in working hard for success.",
+          "bn": "আমি সাফল্যের জন্য কঠোর পরিশ্রমে বিশ্বাস করি।"
+        },
+        {
+          "en": "His story was not believable at all.",
+          "bn": "তার গল্পটি মোটেও বিশ্বাসযোগ্য ছিল না।"
+        }
+      ]
+    },
+    {
+      "root": "Breath",
+      "forms": {
+        "noun": {
+          "w": "breath",
+          "p": "ব্রেথ",
+          "m": "শ্বাস"
+        },
+        "verb": {
+          "w": "breathe",
+          "p": "ব্রিদ",
+          "m": "শ্বাস নেওয়া"
+        },
+        "adj": {
+          "w": "breathless",
+          "p": "ব্রেথলেস",
+          "m": "হাঁপানো"
+        },
+        "adv": {
+          "w": "breathlessly",
+          "p": "ব্রেথলেসলি",
+          "m": "হাঁপাতে হাঁপাতে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Take a deep breath before speaking.",
+          "bn": "কথা বলার আগে একটি দীর্ঘ শ্বাস নিন।"
+        },
+        {
+          "en": "He was breathless after running up the stairs.",
+          "bn": "সিঁড়ি দিয়ে উপরে দৌড়ানোর পর সে হাঁপাচ্ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Boredom",
+      "forms": {
+        "noun": {
+          "w": "boredom",
+          "p": "বোরডম",
+          "m": "একঘেয়েমি"
+        },
+        "verb": {
+          "w": "bore",
+          "p": "বোর",
+          "m": "বিরক্ত করা"
+        },
+        "adj": {
+          "w": "boring",
+          "p": "বোরিং",
+          "m": "একঘেয়ে"
+        },
+        "adv": {
+          "w": "boringly",
+          "p": "বোরিংলি",
+          "m": "বিরক্তিকরভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He reads books to avoid boredom.",
+          "bn": "একঘেয়েমি কাটাতে সে বই পড়ে।"
+        },
+        {
+          "en": "The lecture was long and boring.",
+          "bn": "বক্তৃতাটি দীর্ঘ এবং একঘেয়ে ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Breadth",
+      "forms": {
+        "noun": {
+          "w": "breadth",
+          "p": "ব্রেডথ",
+          "m": "বিস্তার"
+        },
+        "verb": {
+          "w": "broaden",
+          "p": "ব্রডেন",
+          "m": "প্রসারিত করা"
+        },
+        "adj": {
+          "w": "broad",
+          "p": "ব্রড",
+          "m": "প্রশস্ত"
+        },
+        "adv": {
+          "w": "broadly",
+          "p": "ব্রডলি",
+          "m": "ব্যাপকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Travel helps to broaden your mind.",
+          "bn": "ভ্রমণ মনকে প্রসারিত করতে সাহায্য করে।"
+        },
+        {
+          "en": "He smiled broadly at his old friend.",
+          "bn": "সে তার পুরোনো বন্ধুর দিকে তাকিয়ে মন খুলে হাসল।"
+        }
+      ]
+    },
+    {
+      "root": "Behave",
+      "forms": {
+        "noun": {
+          "w": "behavior",
+          "p": "বিহেভিয়ার",
+          "m": "আচরণ"
+        },
+        "verb": {
+          "w": "behave",
+          "p": "বিহেভ",
+          "m": "আচরণ করা"
+        },
+        "adj": {
+          "w": "behavioral",
+          "p": "বিহেভিওরাল",
+          "m": "আচরণগত"
+        },
+        "adv": {
+          "w": "behaviorally",
+          "p": "বিহেভিওরালি",
+          "m": "আচরণগতভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "His good behavior impressed the teacher.",
+          "bn": "তার ভালো আচরণ শিক্ষককে মুগ্ধ করেছিল।"
+        },
+        {
+          "en": "Children should learn to behave properly.",
+          "bn": "শিশুদের সঠিকভাবে আচরণ করতে শেখা উচিত।"
+        }
+      ]
+    },
+    {
+      "root": "Brief",
+      "forms": {
+        "noun": {
+          "w": "brevity",
+          "p": "ব্রেভিটি",
+          "m": "সংক্ষিপ্ততা"
+        },
+        "verb": {
+          "w": "brief",
+          "p": "ব্রীফ",
+          "m": "সংক্ষেপে অবহিত করা"
+        },
+        "adj": {
+          "w": "brief",
+          "p": "ব্রীফ",
+          "m": "সংক্ষিপ্ত"
+        },
+        "adv": {
+          "w": "briefly",
+          "p": "ব্রীফলি",
+          "m": "সংক্ষেপে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Please keep your speech brief.",
+          "bn": "অনুগ্রহ করে আপনার বক্তব্য সংক্ষিপ্ত রাখুন।"
+        },
+        {
+          "en": "She briefly explained the main idea.",
+          "bn": "সে সংক্ষেপে মূল বিষয়টি ব্যাখ্যা করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Boast",
+      "forms": {
+        "noun": {
+          "w": "boast",
+          "p": "বোস্ট",
+          "m": "বড়াই"
+        },
+        "verb": {
+          "w": "boast",
+          "p": "বোস্ট",
+          "m": "বড়াই করা"
+        },
+        "adj": {
+          "w": "boastful",
+          "p": "বোস্টফুল",
+          "m": "অহংকারী"
+        },
+        "adv": {
+          "w": "boastfully",
+          "p": "বোস্টফুলি",
+          "m": "অহংকারবশত"
+        }
+      },
+      "examples": [
+        {
+          "en": "He loves to boast about his success.",
+          "bn": "সে তার সাফল্য নিয়ে বড়াই করতে ভালোবাসে।"
+        },
+        {
+          "en": "She spoke boastfully about her marks.",
+          "bn": "সে তার নম্বর নিয়ে অহংকার করে কথা বলেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Brilliance",
+      "forms": {
+        "noun": {
+          "w": "brilliance",
+          "p": "ব্রিলিয়ান্স",
+          "m": "মেধা"
+        },
+        "verb": null,
+        "adj": {
+          "w": "brilliant",
+          "p": "ব্রিলিয়্যান্ট",
+          "m": "মেধাবী"
+        },
+        "adv": {
+          "w": "brilliantly",
+          "p": "ব্রিলিয়্যান্টলি",
+          "m": "দারুণভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Everyone admired his academic brilliance.",
+          "bn": "সবাই তার একাডেমিক মেধার প্রশংসা করেছিল।"
+        },
+        {
+          "en": "The student performed brilliantly in the exam.",
+          "bn": "ছাত্রটি পরীক্ষায় দারুণ পারফর্ম করেছিল।"
+        }
+      ]
+    }
+  ],
+  "C": [
+    {
+      "root": "Care",
+      "forms": {
+        "noun": {
+          "w": "care",
+          "p": "কেয়ার",
+          "m": "যত্ন"
+        },
+        "verb": {
+          "w": "care",
+          "p": "কেয়ার",
+          "m": "যত্ন নেওয়া"
+        },
+        "adj": {
+          "w": "careful",
+          "p": "কেয়ারফুল",
+          "m": "সতর্ক"
+        },
+        "adv": {
+          "w": "carefully",
+          "p": "কেয়ারফুলি",
+          "m": "সতর্কতার সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She handles the glassware with care.",
+          "bn": "সে কাচের পাত্রগুলো যত্নের সাথে পরিচালনা করে।"
+        },
+        {
+          "en": "Drive carefully on the wet road.",
+          "bn": "ভেজা রাস্তায় সতর্কতার সাথে গাড়ি চালান।"
+        }
+      ]
+    },
+    {
+      "root": "Create",
+      "forms": {
+        "noun": {
+          "w": "creation",
+          "p": "ক্রিয়েশন",
+          "m": "সৃষ্টি"
+        },
+        "verb": {
+          "w": "create",
+          "p": "ক্রিয়েট",
+          "m": "সৃষ্টি করা"
+        },
+        "adj": {
+          "w": "creative",
+          "p": "ক্রিয়েটিভ",
+          "m": "সৃজনশীল"
+        },
+        "adv": {
+          "w": "creatively",
+          "p": "ক্রিয়েটিভলি",
+          "m": "সৃজনশীলভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Artists create beautiful paintings.",
+          "bn": "শিল্পীরা সুন্দর চিত্রকর্ম সৃষ্টি করেন।"
+        },
+        {
+          "en": "She solved the problem creatively.",
+          "bn": "সে সৃজনশীলভাবে সমস্যাটির সমাধান করেছে।"
+        }
+      ]
+    },
+    {
+      "root": "Comfort",
+      "forms": {
+        "noun": {
+          "w": "comfort",
+          "p": "কমফোর্ট",
+          "m": "আরাম"
+        },
+        "verb": {
+          "w": "comfort",
+          "p": "কমফোর্ট",
+          "m": "সান্ত্বনা দেওয়া"
+        },
+        "adj": {
+          "w": "comfortable",
+          "p": "কমফোর্টেবল",
+          "m": "আরামদায়ক"
+        },
+        "adv": {
+          "w": "comfortably",
+          "p": "কমফোর্টেবলি",
+          "m": "আরামদায়কভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "This sofa gives great comfort.",
+          "bn": "এই সোফাটি দারুণ আরাম দেয়।"
+        },
+        {
+          "en": "He sat comfortably in his chair.",
+          "bn": "সে তার চেয়ারে আরামদায়কভাবে বসেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Clear",
+      "forms": {
+        "noun": {
+          "w": "clarity",
+          "p": "ক্ল্যারিটি",
+          "m": "স্পষ্টতা"
+        },
+        "verb": {
+          "w": "clear",
+          "p": "ক্লিয়ার",
+          "m": "পরিষ্কার করা"
+        },
+        "adj": {
+          "w": "clear",
+          "p": "ক্লিয়ার",
+          "m": "স্পষ্ট"
+        },
+        "adv": {
+          "w": "clearly",
+          "p": "ক্লিয়ারলি",
+          "m": "স্পষ্টভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Her voice has remarkable clarity.",
+          "bn": "তার গলায় অসাধারণ স্পষ্টতা রয়েছে।"
+        },
+        {
+          "en": "Please speak clearly so everyone can hear.",
+          "bn": "দয়া করে স্পষ্টভাবে কথা বলুন যাতে সবাই শুনতে পায়।"
+        }
+      ]
+    },
+    {
+      "root": "Compete",
+      "forms": {
+        "noun": {
+          "w": "competition",
+          "p": "কম্পিটিশন",
+          "m": "প্রতিযোগিতা"
+        },
+        "verb": {
+          "w": "compete",
+          "p": "কম্পিট",
+          "m": "প্রতিযোগিতা করা"
+        },
+        "adj": {
+          "w": "competitive",
+          "p": "কম্পিটিটিভ",
+          "m": "প্রতিযোগিতামূলক"
+        },
+        "adv": {
+          "w": "competitively",
+          "p": "কম্পিটিটিভলি",
+          "m": "প্রতিযোগিতামূলকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Many students took part in the competition.",
+          "bn": "অনেক শিক্ষার্থী প্রতিযোগিতায় অংশ নিয়েছিল।"
+        },
+        {
+          "en": "They offer services at competitively low prices.",
+          "bn": "তারা প্রতিযোগিতামূলকভাবে কম মূল্যে সেবা প্রদান করে।"
+        }
+      ]
+    },
+    {
+      "root": "Collect",
+      "forms": {
+        "noun": {
+          "w": "collection",
+          "p": "কালেকশন",
+          "m": "সংগ্রহ"
+        },
+        "verb": {
+          "w": "collect",
+          "p": "কালেক্ট",
+          "m": "সংগ্রহ করা"
+        },
+        "adj": {
+          "w": "collective",
+          "p": "কালেকটিভ",
+          "m": "যৌথ"
+        },
+        "adv": {
+          "w": "collectively",
+          "p": "কালেকটিভলি",
+          "m": "যৌথভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He has a rare coin collection.",
+          "bn": "তার একটি বিরল মুদ্রার সংগ্রহ রয়েছে।"
+        },
+        {
+          "en": "We must make a collective decision.",
+          "bn": "আমাদের একটি যৌথ সিদ্ধান্ত নেওয়া উচিত।"
+        }
+      ]
+    },
+    {
+      "root": "Charm",
+      "forms": {
+        "noun": {
+          "w": "charm",
+          "p": "চার্ম",
+          "m": "আকর্ষণ"
+        },
+        "verb": {
+          "w": "charm",
+          "p": "চার্ম",
+          "m": "মুগ্ধ করা"
+        },
+        "adj": {
+          "w": "charming",
+          "p": "চার্মিং",
+          "m": "মনোমুগ্ধকর"
+        },
+        "adv": {
+          "w": "charmingly",
+          "p": "চার্মিংলি",
+          "m": "মনোমুগ্ধকরভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The village has a unique charm.",
+          "bn": "গ্রামটির একটি অনন্য আকর্ষণ রয়েছে।"
+        },
+        {
+          "en": "She smiled charmingly at the guests.",
+          "bn": "সে অতিথিদের দিকে মনোমুগ্ধকরভাবে হাসল।"
+        }
+      ]
+    },
+    {
+      "root": "Confidence",
+      "forms": {
+        "noun": {
+          "w": "confidence",
+          "p": "কনফিডেন্স",
+          "m": "আত্মবিশ্বাস"
+        },
+        "verb": {
+          "w": "confide",
+          "p": "কনফাইড",
+          "m": "বিশ্বাস করে বলা"
+        },
+        "adj": {
+          "w": "confident",
+          "p": "কনফিডেন্ট",
+          "m": "আত্মবিশ্বাসী"
+        },
+        "adv": {
+          "w": "confidently",
+          "p": "কনফিডেন্টলি",
+          "m": "আত্মবিশ্বাসের সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He answered all questions with confidence.",
+          "bn": "সে আত্মবিশ্বাসের সাথে সব প্রশ্নের উত্তর দিয়েছে।"
+        },
+        {
+          "en": "She spoke confidently on the stage.",
+          "bn": "সে মঞ্চে আত্মবিশ্বাসের সাথে কথা বলেছে।"
+        }
+      ]
+    },
+    {
+      "root": "Caution",
+      "forms": {
+        "noun": {
+          "w": "caution",
+          "p": "কশন",
+          "m": "সতর্কতা"
+        },
+        "verb": {
+          "w": "caution",
+          "p": "কশন",
+          "m": "সতর্ক করা"
+        },
+        "adj": {
+          "w": "cautious",
+          "p": "কশাস",
+          "m": "সতর্ক"
+        },
+        "adv": {
+          "w": "cautiously",
+          "p": "কশাসলি",
+          "m": "সাবধানে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He drives with great caution.",
+          "bn": "সে অত্যন্ত সতর্কতার সাথে গাড়ি চালায়।"
+        },
+        {
+          "en": "The police officer cautioned us about the danger.",
+          "bn": "পুলিশ কর্মকর্তা আমাদের বিপদ সম্পর্কে সতর্ক করেছিলেন।"
+        },
+        {
+          "en": "She walked cautiously on the icy road.",
+          "bn": "সে পিচ্ছিল রাস্তায় সাবধানে হেঁটেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Continue",
+      "forms": {
+        "noun": {
+          "w": "continuation",
+          "p": "কন্টিনিউয়েশন",
+          "m": "ধারাবাহিকতা"
+        },
+        "verb": {
+          "w": "continue",
+          "p": "কন্টিনিউ",
+          "m": "চালিয়ে যাওয়া"
+        },
+        "adj": {
+          "w": "continuous",
+          "p": "কন্টিনিউয়াস",
+          "m": "অবিরাম"
+        },
+        "adv": {
+          "w": "continuously",
+          "p": "কন্টিনিউয়াসলি",
+          "m": "ক্রমাগত"
+        }
+      },
+      "examples": [
+        {
+          "en": "Please continue your speech.",
+          "bn": "দয়া করে আপনার বক্তৃতা চালিয়ে যান।"
+        },
+        {
+          "en": "It rained continuously for three days.",
+          "bn": "তিন দিন ধরে ক্রমাগত বৃষ্টি হয়েছিল।"
+        },
+        {
+          "en": "The machine requires a continuous supply of power.",
+          "bn": "যন্ত্রটির জন্য নিরবচ্ছিন্ন বিদ্যুৎ সরবরাহ প্রয়োজন।"
+        }
+      ]
+    },
+    {
+      "root": "Cheer",
+      "forms": {
+        "noun": {
+          "w": "cheer",
+          "p": "চিয়ার",
+          "m": "আনন্দ"
+        },
+        "verb": {
+          "w": "cheer",
+          "p": "চিয়ার",
+          "m": "উৎসাহিত করা"
+        },
+        "adj": {
+          "w": "cheerful",
+          "p": "চিয়ারফুল",
+          "m": "প্রফুল্ল"
+        },
+        "adv": {
+          "w": "cheerfully",
+          "p": "চিয়ারফুলি",
+          "m": "সানন্দে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The crowd gave a loud cheer.",
+          "bn": "জনতা জোরে উল্লাস করল।"
+        },
+        {
+          "en": "She greeted everyone with a cheerful smile.",
+          "bn": "সে হাসিমুখে সবাইকে স্বাগত জানিয়েছিল।"
+        },
+        {
+          "en": "He cheerfully accepted the task.",
+          "bn": "সে সানন্দে কাজটি গ্রহণ করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Critic",
+      "forms": {
+        "noun": {
+          "w": "criticism",
+          "p": "ক্রিটিসিজম",
+          "m": "সমালোচনা"
+        },
+        "verb": {
+          "w": "criticize",
+          "p": "ক্রিটিসাইজ",
+          "m": "সমালোচনা করা"
+        },
+        "adj": {
+          "w": "critical",
+          "p": "ক্রিটিক্যাল",
+          "m": "সমালোচনামূলক"
+        },
+        "adv": {
+          "w": "critically",
+          "p": "ক্রিটিক্যালি",
+          "m": "গুরুতরভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Do not criticize others without facts.",
+          "bn": "তথ্য ছাড়া অন্যদের সমালোচনা কোরো না।"
+        },
+        {
+          "en": "The patient is critically ill.",
+          "bn": "রোগীটি গুরুতরভাবে অসুস্থ।"
+        },
+        {
+          "en": "She accepted constructive criticism positively.",
+          "bn": "সে গঠনমূলক সমালোচনা ইতিবাচকভাবে গ্রহণ করেছিল।"
+        }
+      ]
+    }
+  ],
+  "D": [
+    {
+      "root": "Decide",
+      "forms": {
+        "noun": {
+          "w": "decision",
+          "p": "ডিজিশন",
+          "m": "সিদ্ধান্ত"
+        },
+        "verb": {
+          "w": "decide",
+          "p": "ডিসাইড",
+          "m": "সিদ্ধান্ত নেওয়া"
+        },
+        "adj": {
+          "w": "decisive",
+          "p": "ডিসাইসিভ",
+          "m": "চূড়ান্ত"
+        },
+        "adv": {
+          "w": "decisively",
+          "p": "ডিসাইসিভলি",
+          "m": "দৃঢ়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "We need to make a quick decision.",
+          "bn": "আমাদের একটি দ্রুত সিদ্ধান্ত নেওয়া দরকার।"
+        },
+        {
+          "en": "She acted decisively in the crisis.",
+          "bn": "তিনি সংকটের সময়ে অত্যন্ত দৃঢ়ভাবে কাজ করেছিলেন।"
+        }
+      ]
+    },
+    {
+      "root": "Depend",
+      "forms": {
+        "noun": {
+          "w": "dependence",
+          "p": "ডিপেন্ডেন্স",
+          "m": "নির্ভরতা"
+        },
+        "verb": {
+          "w": "depend",
+          "p": "ডিপেন্ড",
+          "m": "নির্ভর করা"
+        },
+        "adj": {
+          "w": "dependent",
+          "p": "ডিপেন্ডেন্ট",
+          "m": "নির্ভরশীল"
+        },
+        "adv": {
+          "w": "dependably",
+          "p": "ডিপেন্ডাবলি",
+          "m": "নির্ভরযোগ্যভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "You can depend on me for help.",
+          "bn": "সাহায্যের জন্য তুমি আমার ওপর নির্ভর করতে পারো।"
+        },
+        {
+          "en": "He completes his work dependably.",
+          "bn": "সে তার কাজ অত্যন্ত নির্ভরযোগ্যভাবে সম্পন্ন করে।"
+        }
+      ]
+    },
+    {
+      "root": "Destroy",
+      "forms": {
+        "noun": {
+          "w": "destruction",
+          "p": "ডিস্ট্রাকশন",
+          "m": "ধ্বংস"
+        },
+        "verb": {
+          "w": "destroy",
+          "p": "ডিস্ট্রয়",
+          "m": "ধ্বংস করা"
+        },
+        "adj": {
+          "w": "destructive",
+          "p": "ডিস্ট্রাকটিভ",
+          "m": "ধ্বংসাত্মক"
+        },
+        "adv": {
+          "w": "destructively",
+          "p": "ডিস্ট্রাকটিভলি",
+          "m": "ধ্বংসাত্মকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The storm destroyed many houses.",
+          "bn": "ঝড়টি অনেক ঘরবাড়ি ধ্বংস করেছে।"
+        },
+        {
+          "en": "War causes massive destruction.",
+          "bn": "যুদ্ধ ব্যাপক ধ্বংস ডেকে আনে।"
+        }
+      ]
+    },
+    {
+      "root": "Differ",
+      "forms": {
+        "noun": {
+          "w": "difference",
+          "p": "ডিফারেন্স",
+          "m": "পার্থক্য"
+        },
+        "verb": {
+          "w": "differ",
+          "p": "ডিফার",
+          "m": "ভিন্ন হওয়া"
+        },
+        "adj": {
+          "w": "different",
+          "p": "ডিফারেন্ট",
+          "m": "ভিন্ন"
+        },
+        "adv": {
+          "w": "differently",
+          "p": "ডিফারেন্টলি",
+          "m": "ভিন্নভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Our opinions differ on this topic.",
+          "bn": "এই বিষয়ে আমাদের মতামত ভিন্ন।"
+        },
+        {
+          "en": "They solved the problem differently.",
+          "bn": "তারা সমস্যাটি ভিন্নভাবে সমাধান করেছে।"
+        }
+      ]
+    },
+    {
+      "root": "Defend",
+      "forms": {
+        "noun": {
+          "w": "defense",
+          "p": "ডিফেন্স",
+          "m": "প্রতিরক্ষা"
+        },
+        "verb": {
+          "w": "defend",
+          "p": "ডিফেন্ড",
+          "m": "রক্ষা করা"
+        },
+        "adj": {
+          "w": "defensive",
+          "p": "ডিফেন্সিভ",
+          "m": "আত্মরক্ষামূলক"
+        },
+        "adv": {
+          "w": "defensively",
+          "p": "ডিফেন্সিভলি",
+          "m": "আত্মরক্ষামূলকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The army will defend the country.",
+          "bn": "সেনাবাহিনী দেশকে রক্ষা করবে।"
+        },
+        {
+          "en": "He answered the questions defensively.",
+          "bn": "সে আত্মরক্ষামূলকভাবে প্রশ্নগুলোর উত্তর দিয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Delight",
+      "forms": {
+        "noun": {
+          "w": "delight",
+          "p": "ডিলাইট",
+          "m": "আনন্দ"
+        },
+        "verb": {
+          "w": "delight",
+          "p": "ডিলাইট",
+          "m": "আনন্দ দেওয়া"
+        },
+        "adj": {
+          "w": "delightful",
+          "p": "ডিলাইটফুল",
+          "m": "আনন্দদায়ক"
+        },
+        "adv": {
+          "w": "delightfully",
+          "p": "ডিলাইটফুলি",
+          "m": "মনোরমভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The news brought delight to everyone.",
+          "bn": "সংবাদটি সবার জন্য আনন্দ নিয়ে এসেছিল।"
+        },
+        {
+          "en": "The children sang delightfully.",
+          "bn": "শিশুরা মনোরমভাবে গান গেয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Describe",
+      "forms": {
+        "noun": {
+          "w": "description",
+          "p": "ডেসক্রিপশন",
+          "m": "বিবরণ"
+        },
+        "verb": {
+          "w": "describe",
+          "p": "ডিসক্রাইব",
+          "m": "বর্ণনা করা"
+        },
+        "adj": {
+          "w": "descriptive",
+          "p": "ডিসক্রিপটিভ",
+          "m": "বর্ণনামূলক"
+        },
+        "adv": {
+          "w": "descriptively",
+          "p": "ডিসক্রিপটিভলি",
+          "m": "বর্ণনামূলকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Can you describe the incident?",
+          "bn": "তুমি কি ঘটনাটি বর্ণনা করতে পারো?"
+        },
+        {
+          "en": "The book contains descriptive writing.",
+          "bn": "বইটিতে বর্ণনামূলক লেখা রয়েছে।"
+        }
+      ]
+    },
+    {
+      "root": "Direct",
+      "forms": {
+        "noun": {
+          "w": "direction",
+          "p": "ডিরেকশন",
+          "m": "দিক নির্দেশনা"
+        },
+        "verb": {
+          "w": "direct",
+          "p": "ডিরেক্ট",
+          "m": "পরিচালনা করা"
+        },
+        "adj": {
+          "w": "direct",
+          "p": "ডিরেক্ট",
+          "m": "সরাসরি"
+        },
+        "adv": {
+          "w": "directly",
+          "p": "ডিরেক্টলি",
+          "m": "সরাসরিভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She gives clear direction to the team.",
+          "bn": "সে দলকে স্পষ্ট নির্দেশনা দেয়।"
+        },
+        {
+          "en": "Please speak to me directly.",
+          "bn": "দয়া করে আমার সাথে সরাসরি কথা বলো।"
+        }
+      ]
+    },
+    {
+      "root": "Danger",
+      "forms": {
+        "noun": {
+          "w": "danger",
+          "p": "ডেইঞ্জার",
+          "m": "বিপদ"
+        },
+        "verb": {
+          "w": "endanger",
+          "p": "এনডেইঞ্জার",
+          "m": "বিপন্ন করা"
+        },
+        "adj": {
+          "w": "dangerous",
+          "p": "ডেইঞ্জারাস",
+          "m": "বিপজ্জনক"
+        },
+        "adv": {
+          "w": "dangerously",
+          "p": "ডেইঞ্জারাসলি",
+          "m": "বিপজ্জনকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He was unaware of the danger ahead.",
+          "bn": "সে সামনের বিপদ সম্পর্কে সচেতন ছিল না।"
+        },
+        {
+          "en": "The driver was operating the vehicle dangerously.",
+          "bn": "চালক বিপজ্জনকভাবে গাড়িটি চালাচ্ছিলেন।"
+        }
+      ]
+    },
+    {
+      "root": "Doubt",
+      "forms": {
+        "noun": {
+          "w": "doubt",
+          "p": "ডাউট",
+          "m": "সন্দেহ"
+        },
+        "verb": {
+          "w": "doubt",
+          "p": "ডাউট",
+          "m": "সন্দেহ করা"
+        },
+        "adj": {
+          "w": "doubtful",
+          "p": "ডাউটফুল",
+          "m": "সন্দেহজনক"
+        },
+        "adv": {
+          "w": "doubtfully",
+          "p": "ডাউটফুলি",
+          "m": "সন্দেহের সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "I have no doubt about his intention.",
+          "bn": "তার উদ্দেশ্য নিয়ে আমার কোনো সন্দেহ নেই।"
+        },
+        {
+          "en": "She looked at the strange man doubtfully.",
+          "bn": "সে অপরিচিত লোকটির দিকে সন্দেহের সাথে তাকাল।"
+        }
+      ]
+    },
+    {
+      "root": "Decorate",
+      "forms": {
+        "noun": {
+          "w": "decoration",
+          "p": "ডেকোরেশন",
+          "m": "সাজসজ্জা"
+        },
+        "verb": {
+          "w": "decorate",
+          "p": "ডেকোরেট",
+          "m": "সাজানো"
+        },
+        "adj": {
+          "w": "decorative",
+          "p": "ডেকোরেটিভ",
+          "m": "আলংকারিক"
+        },
+        "adv": {
+          "w": "decoratively",
+          "p": "ডেকোরেটিভলি",
+          "m": "সৌন্দর্যমণ্ডিতভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "They decided to decorate the hall for the event.",
+          "bn": "তারা অনুষ্ঠানের জন্য হলটি সাজানোর সিদ্ধান্ত নিয়েছে।"
+        },
+        {
+          "en": "The cakes were decoratively arranged on the table.",
+          "bn": "কেকগুলো টেবিলের ওপর সৌন্দর্যমণ্ডিতভাবে সাজানো ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Drama",
+      "forms": {
+        "noun": {
+          "w": "drama",
+          "p": "ড্রামা",
+          "m": "নাটক"
+        },
+        "verb": {
+          "w": "dramatize",
+          "p": "ড্রামাটাইজ",
+          "m": "নাট্যরূপ দেওয়া"
+        },
+        "adj": {
+          "w": "dramatic",
+          "p": "ড্রামাটিক",
+          "m": "নাটকীয়"
+        },
+        "adv": {
+          "w": "dramatically",
+          "p": "ড্রামাটিকালি",
+          "m": "নাটকীয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "There was a dramatic change in the weather.",
+          "bn": " আবহাওয়ায় একটি নাটকীয় পরিবর্তন এসেছিল।"
+        },
+        {
+          "en": "The company's profits increased dramatically.",
+          "bn": "কোম্পানির লাভ নাটকীয়ভাবে বৃদ্ধি পেয়েছে।"
+        }
+      ]
+    }
+  ],
+  "E": [
+    {
+      "root": "Economy",
+      "forms": {
+        "noun": {
+          "w": "economy",
+          "p": "ইকোনমি",
+          "m": "অর্থনীতি"
+        },
+        "verb": {
+          "w": "economize",
+          "p": "ইকোনোমাইজ",
+          "m": "কম খরচ করা"
+        },
+        "adj": {
+          "w": "economical",
+          "p": "ইকোনমিক্যাল",
+          "m": "সাশ্রয়ী"
+        },
+        "adv": {
+          "w": "economically",
+          "p": "ইকোনমিক্যালি",
+          "m": "সাশ্রয়ীভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The country's economy is growing rapidly.",
+          "bn": "দেশের অর্থনীতি দ্রুত বৃদ্ধি পাচ্ছে।"
+        },
+        {
+          "en": "We must economize on fuel.",
+          "bn": "আমাদের জ্বালানি ব্যবহারে সাশ্রয়ী হতে হবে।"
+        }
+      ]
+    },
+    {
+      "root": "Educate",
+      "forms": {
+        "noun": {
+          "w": "education",
+          "p": "এডুকেশন",
+          "m": "শিক্ষা"
+        },
+        "verb": {
+          "w": "educate",
+          "p": "এডুকেইট",
+          "m": "শিক্ষিত করা"
+        },
+        "adj": {
+          "w": "educational",
+          "p": "এডুকেশনাল",
+          "m": "শিক্ষামূলক"
+        },
+        "adv": {
+          "w": "educationally",
+          "p": "এডুকেশনালি",
+          "m": "শিক্ষাগতভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Education is the backbone of a nation.",
+          "bn": "শিক্ষা জাতির মেরুদণ্ড।"
+        },
+        {
+          "en": "This trip was educationally valuable.",
+          "bn": "এই ভ্রমণটি শিক্ষাগতভাবে মূল্যবান ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Effect",
+      "forms": {
+        "noun": {
+          "w": "effect",
+          "p": "ইফেক্ট",
+          "m": "প্রভাব"
+        },
+        "verb": {
+          "w": "effect",
+          "p": "ইফেক্ট",
+          "m": "বাস্তবায়ন করা"
+        },
+        "adj": {
+          "w": "effective",
+          "p": "ইফেক্টিভ",
+          "m": "কার্যকর"
+        },
+        "adv": {
+          "w": "effectively",
+          "p": "ইফেক্টিভলি",
+          "m": "কার্যকরভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The medicine had an immediate effect.",
+          "bn": "ঔষধটির তাৎক্ষণিক প্রভাব ছিল।"
+        },
+        {
+          "en": "She solved the problem effectively.",
+          "bn": "সে সমস্যাটি কার্যকরভাবে সমাধান করেছে।"
+        }
+      ]
+    },
+    {
+      "root": "Embarrass",
+      "forms": {
+        "noun": {
+          "w": "embarrassment",
+          "p": "এমব্যারাসমেন্ট",
+          "m": "লজ্জা"
+        },
+        "verb": {
+          "w": "embarrass",
+          "p": "এমব্যারাস",
+          "m": "লজ্জিত করা"
+        },
+        "adj": {
+          "w": "embarrassing",
+          "p": "এমব্যারাসিং",
+          "m": "লজ্জাজনক"
+        },
+        "adv": {
+          "w": "embarrassingly",
+          "p": "এমব্যারাসিংলি",
+          "m": "লজ্জাজনকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He faced a moment of embarrassment.",
+          "bn": "সে এক মুহূর্তের জন্য লজ্জায় পড়েছিল।"
+        },
+        {
+          "en": "It was an embarrassing situation for everyone.",
+          "bn": "এটি সবার জন্যই একটি লজ্জাজনক পরিস্থিতি ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Encourage",
+      "forms": {
+        "noun": {
+          "w": "encouragement",
+          "p": "এনকারেজমেন্ট",
+          "m": "উৎসাহ"
+        },
+        "verb": {
+          "w": "encourage",
+          "p": "এনকারেজ",
+          "m": "উৎসাহিত করা"
+        },
+        "adj": {
+          "w": "encouraging",
+          "p": "এনকারেজিং",
+          "m": "আশাব্যঞ্জক"
+        },
+        "adv": {
+          "w": "encouragingly",
+          "p": "এনকারেজিংলি",
+          "m": "উৎসাহজনকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Her words gave me great encouragement.",
+          "bn": "তার কথা আমাকে দারুণ উৎসাহ দিয়েছে।"
+        },
+        {
+          "en": "Teachers should encourage students to read.",
+          "bn": "শিক্ষকদের উচিত ছাত্রদের পড়তে উৎসাহিত করা।"
+        }
+      ]
+    },
+    {
+      "root": "Energize",
+      "forms": {
+        "noun": {
+          "w": "energy",
+          "p": "এনার্জি",
+          "m": "শক্তি"
+        },
+        "verb": {
+          "w": "energize",
+          "p": "এনার্জাইজ",
+          "m": "উদ্যমী করা"
+        },
+        "adj": {
+          "w": "energetic",
+          "p": "এনার্জেটিক",
+          "m": "কর্মঠ"
+        },
+        "adv": {
+          "w": "energetically",
+          "p": "এনার্জেটিক্যালি",
+          "m": "উদ্যমের সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Solar energy is clean and renewable.",
+          "bn": "সৌরশক্তি পরিচ্ছন্ন এবং নবায়নযোগ্য।"
+        },
+        {
+          "en": "The team worked energetically to finish the task.",
+          "bn": "কাজটি শেষ করতে দলটি উদ্যমের সাথে কাজ করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Enjoy",
+      "forms": {
+        "noun": {
+          "w": "enjoyment",
+          "p": "এনজয়মেন্ট",
+          "m": "উপভোগ"
+        },
+        "verb": {
+          "w": "enjoy",
+          "p": "এনজয়",
+          "m": "উপভোগ করা"
+        },
+        "adj": {
+          "w": "enjoyable",
+          "p": "এনজয়েবল",
+          "m": "উপভোগ্য"
+        },
+        "adv": {
+          "w": "enjoyably",
+          "p": "এনজয়েবলি",
+          "m": "উপভোগ্যভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "I enjoy listening to music in my free time.",
+          "bn": "আমি অবসর সময়ে গান শুনতে উপভোগ করি।"
+        },
+        {
+          "en": "They spent the evening enjoyably.",
+          "bn": "তারা সন্ধ্যাটি উপভোগ্যভাবে কাটিয়েছে।"
+        }
+      ]
+    },
+    {
+      "root": "Excite",
+      "forms": {
+        "noun": {
+          "w": "excitement",
+          "p": "এক্সাইটমেন্ট",
+          "m": "উত্তেজনা"
+        },
+        "verb": {
+          "w": "excite",
+          "p": "এক্সাইট",
+          "m": "উত্তেজিত করা"
+        },
+        "adj": {
+          "w": "exciting",
+          "p": "এক্সাইটিং",
+          "m": "রোমাঞ্চকর"
+        },
+        "adv": {
+          "w": "excitingly",
+          "p": "এক্সাইটিংলি",
+          "m": "রোমাঞ্চকরভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The match created great excitement among fans.",
+          "bn": "ম্যাচটি সমর্থকদের মধ্যে ব্যাপক উত্তেজনা সৃষ্টি করেছিল।"
+        },
+        {
+          "en": "It was an exciting game from the start.",
+          "bn": "এটি শুরু থেকেই একটি রোমাঞ্চকর খেলা ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Exhaust",
+      "forms": {
+        "noun": {
+          "w": "exhaustion",
+          "p": "এক্সজসশন",
+          "m": "চরম ক্লান্তি"
+        },
+        "verb": {
+          "w": "exhaust",
+          "p": "এক্সজস্ট",
+          "m": "ক্লান্ত করা"
+        },
+        "adj": {
+          "w": "exhaustive",
+          "p": "এক্সজস্টিভ",
+          "m": "পুঙ্খানুপুঙ্খ"
+        },
+        "adv": {
+          "w": "exhaustively",
+          "p": "এক্সজস্টিভলি",
+          "m": "বিশদভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She was suffering from physical exhaustion.",
+          "bn": "সে শারীরিক ক্লান্তিতে ভুগছিল।"
+        },
+        {
+          "en": "The team investigated the matter exhaustively.",
+          "bn": "দলটি বিষয়টি নিয়ে বিশদভাবে তদন্ত করেছে।"
+        }
+      ]
+    },
+    {
+      "root": "Expand",
+      "forms": {
+        "noun": {
+          "w": "expansion",
+          "p": "এক্সপ্যানশন",
+          "m": "সম্প্রসারণ"
+        },
+        "verb": {
+          "w": "expand",
+          "p": "এক্সপ্যান্ড",
+          "m": "প্রসারিত করা"
+        },
+        "adj": {
+          "w": "expansive",
+          "p": "এক্সপ্যানসিভ",
+          "m": "প্রসারণশীল"
+        },
+        "adv": {
+          "w": "expansively",
+          "p": "এক্সপ্যানসিভলি",
+          "m": "বিস্তৃতভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Metals expand when heated.",
+          "bn": "তাপ দিলে ধাতু প্রসারিত হয়।"
+        },
+        {
+          "en": "The company planned a major expansion.",
+          "bn": "কোম্পানিটি একটি বড় সম্প্রসারণের পরিকল্পনা করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Express",
+      "forms": {
+        "noun": {
+          "w": "expression",
+          "p": "এক্সপ্রেশন",
+          "m": "অভিব্যক্তি"
+        },
+        "verb": {
+          "w": "express",
+          "p": "এক্সপ্রেস",
+          "m": "প্রকাশ করা"
+        },
+        "adj": {
+          "w": "expressive",
+          "p": "এক্সপ্রেসিভ",
+          "m": "ভাবপূর্ণ"
+        },
+        "adv": {
+          "w": "expressively",
+          "p": "এক্সপ্রেসিভলি",
+          "m": "ভাবপূর্ণভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He failed to express his feelings clearly.",
+          "bn": "সে তার অনুভূতি স্পষ্ট করে প্রকাশ করতে ব্যর্থ হয়েছিল।"
+        },
+        {
+          "en": "Her eyes are very expressive.",
+          "bn": "তার চোখ দুটি খুবই ভাবপূর্ণ।"
+        }
+      ]
+    },
+    {
+      "root": "Enthusiasm",
+      "forms": {
+        "noun": {
+          "w": "enthusiasm",
+          "p": "ইনথুজিয়াজম",
+          "m": "উৎসাহ"
+        },
+        "verb": {
+          "w": "enthuse",
+          "p": "ইনথুজ",
+          "m": "উৎসাহিত করা"
+        },
+        "adj": {
+          "w": "enthusiastic",
+          "p": "ইনথুজিয়াস্টিক",
+          "m": "উৎসাহী"
+        },
+        "adv": {
+          "w": "enthusiastically",
+          "p": "ইনথুজিয়াস্টিক্যালি",
+          "m": "উৎসাহের সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He showed great enthusiasm for the project.",
+          "bn": "প্রকল্পটির প্রতি সে দারুণ উৎসাহ দেখিয়েছিল।"
+        },
+        {
+          "en": "They welcomed the guests enthusiastically.",
+          "bn": "তারা উৎসাহের সাথে অতিথিদের স্বাগত জানিয়েছিল।"
+        }
+      ]
+    }
+  ],
+  "F": [
+    {
+      "root": "Fascination",
+      "forms": {
+        "noun": {
+          "w": "fascination",
+          "p": "ফ্যাসিনেশন",
+          "m": "মুগ্ধতা"
+        },
+        "verb": {
+          "w": "fascinate",
+          "p": "ফ্যাসিনেট",
+          "m": "মুগ্ধ করা"
+        },
+        "adj": {
+          "w": "fascinating",
+          "p": "ফ্যাসিনেটিং",
+          "m": "চিত্তাকর্ষক"
+        },
+        "adv": {
+          "w": "fascinatingly",
+          "p": "ফ্যাসিনেটিংলি",
+          "m": "চিত্তাকর্ষকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The historical story has a great fascination for me.",
+          "bn": "ঐতিহাসিক গল্পটি আমাকে গভীরভাবে মুগ্ধ করে।"
+        },
+        {
+          "en": "She told a fascinating story about her travels.",
+          "bn": "সে তার ভ্রমণ সম্পর্কে একটি চিত্তাকর্ষক গল্প বলেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Flexibility",
+      "forms": {
+        "noun": {
+          "w": "flexibility",
+          "p": "ফ্লেক্সিবিলিটি",
+          "m": "নমনীয়তা"
+        },
+        "verb": {
+          "w": "flex",
+          "p": "ফ্লেক্স",
+          "m": "বাঁকানো"
+        },
+        "adj": {
+          "w": "flexible",
+          "p": "ফ্লেক্সিবল",
+          "m": "নমনীয়"
+        },
+        "adv": {
+          "w": "flexibly",
+          "p": "ফ্লেক্সিবলি",
+          "m": "নমনীয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Yoga helps to increase body flexibility.",
+          "bn": "যোগব্যায়াম শরীরের নমনীয়তা বাড়াতে সাহায্য করে।"
+        },
+        {
+          "en": "We need a flexible work schedule.",
+          "bn": "আমাদের একটি নমনীয় কাজের সময়সূচী দরকার।"
+        }
+      ]
+    },
+    {
+      "root": "Force",
+      "forms": {
+        "noun": {
+          "w": "force",
+          "p": "ফোর্স",
+          "m": "বল বা শক্তি"
+        },
+        "verb": {
+          "w": "force",
+          "p": "ফোর্স",
+          "m": "বাধ্য করা"
+        },
+        "adj": {
+          "w": "forceful",
+          "p": "ফোর্সফুল",
+          "m": "জোরালো"
+        },
+        "adv": {
+          "w": "forcefully",
+          "p": "ফোর্সফুলি",
+          "m": "জোরালোভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Do not force anyone to accept your opinion.",
+          "bn": "কাউকে আপনার মতামত মেনে নিতে বাধ্য করবেন না।"
+        },
+        {
+          "en": "She presented her argument forcefully.",
+          "bn": "সে তার যুক্তি জোরালোভাবে উপস্থাপন করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Forgiveness",
+      "forms": {
+        "noun": {
+          "w": "forgiveness",
+          "p": "ফরগিভনেস",
+          "m": "ক্ষমা"
+        },
+        "verb": {
+          "w": "forgive",
+          "p": "ফরগিভ",
+          "m": "ক্ষমা করা"
+        },
+        "adj": {
+          "w": "forgiving",
+          "p": "ফরগিভিং",
+          "m": "ক্ষমাশীল"
+        },
+        "adv": {
+          "w": "forgivingly",
+          "p": "ফরগিভিংলি",
+          "m": "ক্ষমাশীলভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She asked for his forgiveness after the mistake.",
+          "bn": "ভুলের পর সে তার কাছে ক্ষমা চেয়েছিল।"
+        },
+        {
+          "en": "Please forgive my late reply.",
+          "bn": "দয়া করে আমার দেরিতে উত্তর দেওয়াটি ক্ষমা করুন।"
+        }
+      ]
+    },
+    {
+      "root": "Formality",
+      "forms": {
+        "noun": {
+          "w": "formality",
+          "p": "ফরম্যালিটি",
+          "m": "আনুষ্ঠানিকতা"
+        },
+        "verb": {
+          "w": "formalize",
+          "p": "ফরম্যালাইজ",
+          "m": "আনুষ্ঠানিক রূপ দেওয়া"
+        },
+        "adj": {
+          "w": "formal",
+          "p": "ফরমাল",
+          "m": "আনুষ্ঠানিক"
+        },
+        "adv": {
+          "w": "formally",
+          "p": "ফরমালি",
+          "m": "আনুষ্ঠানিকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He wore a formal suit to the interview.",
+          "bn": "সে ইন্টারভিউয়ে একটি আনুষ্ঠানিক স্যুট পরেছিল।"
+        },
+        {
+          "en": "The agreement was formally signed yesterday.",
+          "bn": "চুক্তিটি গতকাল আনুষ্ঠানিকভাবে স্বাক্ষরিত হয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Freedom",
+      "forms": {
+        "noun": {
+          "w": "freedom",
+          "p": "ফ্রিডম",
+          "m": "স্বাধীনতা"
+        },
+        "verb": {
+          "w": "free",
+          "p": "ফ্রি",
+          "m": "মুক্ত করা"
+        },
+        "adj": {
+          "w": "free",
+          "p": "ফ্রি",
+          "m": "মুক্ত"
+        },
+        "adv": {
+          "w": "freely",
+          "p": "ফ্রিলি",
+          "m": "স্বাধীনভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Freedom of speech is a fundamental right.",
+          "bn": "বাকস্বাধীনতা একটি মৌলিক অধিকার।"
+        },
+        {
+          "en": "You can share your thoughts freely here.",
+          "bn": "আপনি এখানে আপনার চিন্তা স্বাধীনভাবে শেয়ার করতে পারেন।"
+        }
+      ]
+    },
+    {
+      "root": "Fright",
+      "forms": {
+        "noun": {
+          "w": "fright",
+          "p": "ফ্রাইট",
+          "m": "ভয়"
+        },
+        "verb": {
+          "w": "frighten",
+          "p": "ফ্রাইটেন",
+          "m": "ভয় দেখানো"
+        },
+        "adj": {
+          "w": "frightening",
+          "p": "ফ্রাইটেনিং",
+          "m": "ভীতিজনক"
+        },
+        "adv": {
+          "w": "frighteningly",
+          "p": "ফ্রাইটেনিংলি",
+          "m": "ভীতিজনকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The loud noise gave him a sudden fright.",
+          "bn": "বিকট শব্দটি তাকে হঠাৎ ভয় পাইয়ে দিয়েছিল।"
+        },
+        {
+          "en": "It was a frightening experience for the child.",
+          "bn": "এটি শিশুটির জন্য একটি ভীতিজনক অভিজ্ঞতা ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Function",
+      "forms": {
+        "noun": {
+          "w": "function",
+          "p": "ফাংশন",
+          "m": "কার্যক্ষমতা বা অনুষ্ঠান"
+        },
+        "verb": {
+          "w": "function",
+          "p": "ফাংশন",
+          "m": "কাজ করা"
+        },
+        "adj": {
+          "w": "functional",
+          "p": "ফাংশনাল",
+          "m": "কার্যকরী"
+        },
+        "adv": {
+          "w": "functionally",
+          "p": "ফাংশনালি",
+          "m": "কার্যকরীভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The new laptop is fully functional.",
+          "bn": "নতুন ল্যাপটপটি সম্পূর্ণরূপে কার্যকরী।"
+        },
+        {
+          "en": "The system fails to function properly.",
+          "bn": "সিস্টেমটি সঠিকভাবে কাজ করতে ব্যর্থ হয়।"
+        }
+      ]
+    },
+    {
+      "root": "Frequency",
+      "forms": {
+        "noun": {
+          "w": "frequency",
+          "p": "ফ্রিকোয়েন্সি",
+          "m": "ঘনত্ব বা বারবার ঘটার হার"
+        },
+        "verb": {
+          "w": "frequent",
+          "p": "ফ্রিকোয়েন্ট",
+          "m": "ঘন ঘন যাওয়া"
+        },
+        "adj": {
+          "w": "frequent",
+          "p": "ফ্রিকোয়েন্ট",
+          "m": "ঘন ঘন বা নিয়মিত"
+        },
+        "adv": {
+          "w": "frequently",
+          "p": "ফ্রিকোয়েন্টলি",
+          "m": "প্রায়ই বা ঘন ঘন"
+        }
+      },
+      "examples": [
+        {
+          "en": "The frequency of earthquakes has increased.",
+          "bn": "ভূমিকম্পের পুনরাবৃত্তির হার বেড়ে গেছে।"
+        },
+        {
+          "en": "He makes frequent visits to the library.",
+          "bn": "সে প্রায়ই লাইব্রেরিতে যায়।"
+        },
+        {
+          "en": "She frequently eats out with her friends.",
+          "bn": "সে তার বন্ধুদের সাথে প্রায়ই বাইরে খায়।"
+        }
+      ]
+    },
+    {
+      "root": "Fury",
+      "forms": {
+        "noun": {
+          "w": "fury",
+          "p": "ফিউরি",
+          "m": "প্রচণ্ড রাগ"
+        },
+        "verb": {
+          "w": "infuriate",
+          "p": "ইনফিউরিয়েট",
+          "m": "ভীষণ রাগান"
+        },
+        "adj": {
+          "w": "furious",
+          "p": "ফিউরিয়াস",
+          "m": "খুব ক্রুদ্ধ"
+        },
+        "adv": {
+          "w": "furiously",
+          "p": "ফিউরিয়াসলি",
+          "m": "প্রচণ্ড রাগের সঙ্গে"
+        }
+      },
+      "examples": [
+        {
+          "en": "His eyes were filled with fury.",
+          "bn": "তার চোখ প্রচণ্ড রাগে ভরা ছিল।"
+        },
+        {
+          "en": "She was furious at the delay.",
+          "bn": "বিলম্বের কারণে সে খুব ক্রুদ্ধ হয়েছিল।"
+        },
+        {
+          "en": "He worked furiously to finish the job.",
+          "bn": "কাজটি শেষ করতে সে খুব দ্রুততার সাথে কাজ করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Fortune",
+      "forms": {
+        "noun": {
+          "w": "fortune",
+          "p": "ফরচুন",
+          "m": "ভাগ্য বা প্রচুর সম্পদ"
+        },
+        "verb": null,
+        "adj": {
+          "w": "fortunate",
+          "p": "ফরচুনেট",
+          "m": "ভাগ্যবান"
+        },
+        "adv": {
+          "w": "fortunately",
+          "p": "ফরচুনেটলি",
+          "m": "ভাগ্যক্রমে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He spent a fortune on his new house.",
+          "bn": "সে তার নতুন বাড়ির পেছনে প্রচুর অর্থ ব্যয় করেছে।"
+        },
+        {
+          "en": "We are fortunate to have good neighbors.",
+          "bn": "ভালো প্রতিবেশী পেয়ে আমরা ভাগ্যবান।"
+        },
+        {
+          "en": "Fortunately, nobody was hurt in the accident.",
+          "bn": "ভাগ্যক্রমে দুর্ঘটনায় কেউ আহত হয়নি।"
+        }
+      ]
+    },
+    {
+      "root": "Final",
+      "forms": {
+        "noun": {
+          "w": "final",
+          "p": "ফাইনাল",
+          "m": "চূড়ান্ত পরীক্ষা বা পর্যায়"
+        },
+        "verb": {
+          "w": "finalize",
+          "p": "ফাইনালাইজ",
+          "m": "চূড়ান্ত করা"
+        },
+        "adj": {
+          "w": "final",
+          "p": "ফাইনাল",
+          "m": "শেষ বা চূড়ান্ত"
+        },
+        "adv": {
+          "w": "finally",
+          "p": "ফাইনালি",
+          "m": "অবশেষে"
+        }
+      },
+      "examples": [
+        {
+          "en": "They will finalize the report by evening.",
+          "bn": "তারা সন্ধ্যার মধ্যে প্রতিবেদনটি চূড়ান্ত করবে।"
+        },
+        {
+          "en": "This is my final warning to you.",
+          "bn": "এটি তোমাকে আমার শেষ সতর্কবার্তা।"
+        },
+        {
+          "en": "Finally, the train arrived at the station.",
+          "bn": "অবশেষে ট্রেনটি স্টেশনে পৌঁছাল।"
+        }
+      ]
+    }
+  ],
+  "G": [
+    {
+      "root": "Glory",
+      "forms": {
+        "noun": {
+          "w": "glory",
+          "p": "গ্লোরি",
+          "m": "মহিমা"
+        },
+        "verb": {
+          "w": "glorify",
+          "p": "গ্লোরিফাই",
+          "m": "মহিমান্বিত করা"
+        },
+        "adj": {
+          "w": "glorious",
+          "p": "গ্লোরিয়াস",
+          "m": "মহিমান্বিত"
+        },
+        "adv": {
+          "w": "gloriously",
+          "p": "গ্লোরিয়াসলি",
+          "m": "চমৎকারভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "They fought for the glory of their country.",
+          "bn": "তারা তাদের দেশের মহিমার জন্য লড়াই করেছিল।"
+        },
+        {
+          "en": "The sun shone gloriously in the sky.",
+          "bn": "সূর্য আকাশে চমৎকারভাবে জ্বলজ্বল করছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Grace",
+      "forms": {
+        "noun": {
+          "w": "grace",
+          "p": "গ্রেস",
+          "m": "মার্জিত ভাব"
+        },
+        "verb": {
+          "w": "grace",
+          "p": "গ্রেস",
+          "m": "অলঙ্কৃত করা"
+        },
+        "adj": {
+          "w": "graceful",
+          "p": "গ্রেসফুল",
+          "m": "মার্জিত"
+        },
+        "adv": {
+          "w": "gracefully",
+          "p": "গ্রেসফুলি",
+          "m": "সুন্দরভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She danced with great grace.",
+          "bn": "সে অত্যন্ত মার্জিত ভঙ্গিতে নেচেছিল।"
+        },
+        {
+          "en": "The swan swam gracefully across the lake.",
+          "bn": "রাজহাঁসটি হ্রদের বুকে সুন্দরভাবে সাঁতার কেটেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Grief",
+      "forms": {
+        "noun": {
+          "w": "grief",
+          "p": "গ্রিফ",
+          "m": "শোক"
+        },
+        "verb": {
+          "w": "grieve",
+          "p": "গ্রিভ",
+          "m": "শোক প্রকাশ করা"
+        },
+        "adj": {
+          "w": "grievous",
+          "p": "গ্রিভাস",
+          "m": "মারাত্মক"
+        },
+        "adv": {
+          "w": "grievously",
+          "p": "গ্রিভাসলি",
+          "m": "গুরুতরভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She was overwhelmed with grief after the loss.",
+          "bn": "স্বজন হারানোর পর সে শোকে বিহ্বল হয়ে পড়েছিল।"
+        },
+        {
+          "en": "He was grievously injured in the accident.",
+          "bn": "দুর্ঘটনায় সে গুরুতরভাবে আহত হয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Gentle",
+      "forms": {
+        "noun": {
+          "w": "gentleness",
+          "p": "জেন্টলনেস",
+          "m": "নম্রতা"
+        },
+        "verb": {
+          "w": "gentle",
+          "p": "জেন্টল",
+          "m": "শান্ত করা"
+        },
+        "adj": {
+          "w": "gentle",
+          "p": "জেন্টল",
+          "m": "নম্র"
+        },
+        "adv": {
+          "w": "gently",
+          "p": "জেন্টলি",
+          "m": "নম্রভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He spoke in a gentle voice.",
+          "bn": "সে নম্র স্বরে কথা বলেছিল।"
+        },
+        {
+          "en": "She gently closed the door.",
+          "bn": "সে আস্তে করে দরজাটি বন্ধ করল।"
+        }
+      ]
+    },
+    {
+      "root": "Gain",
+      "forms": {
+        "noun": {
+          "w": "gain",
+          "p": "গেইন",
+          "m": "লাভ"
+        },
+        "verb": {
+          "w": "gain",
+          "p": "গেইন",
+          "m": "অর্জন করা"
+        },
+        "adj": {
+          "w": "gainful",
+          "p": "গেইনফুল",
+          "m": "লাভজনক"
+        },
+        "adv": {
+          "w": "gainfully",
+          "p": "গেইনফুলি",
+          "m": "লাভজনকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He stands to gain a lot from this deal.",
+          "bn": "এই চুক্তি থেকে তার অনেক লাভ করার সুযোগ রয়েছে।"
+        },
+        {
+          "en": "They are gainfully employed in a tech company.",
+          "bn": "তারা একটি প্রযুক্তি কোম্পানিতে লাভজনকভাবে নিয়োজিত।"
+        }
+      ]
+    },
+    {
+      "root": "Gloom",
+      "forms": {
+        "noun": {
+          "w": "gloom",
+          "p": "গ্লুম",
+          "m": "বিষাদ"
+        },
+        "verb": {
+          "w": "gloom",
+          "p": "গ্লুম",
+          "m": "বিষণ্ণ হওয়া"
+        },
+        "adj": {
+          "w": "gloomy",
+          "p": "গ্লুমি",
+          "m": "বিষণ্ণ"
+        },
+        "adv": {
+          "w": "gloomily",
+          "p": "গ্লুমিলি",
+          "m": "বিষণ্ণভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The weather today is very gloomy.",
+          "bn": "আজকের আবহাওয়া খুবই বিষণ্ণ।"
+        },
+        {
+          "en": "He looked gloomily out the window.",
+          "bn": "সে বিষণ্ণভাবে জানালার বাইরে তাকাল।"
+        }
+      ]
+    },
+    {
+      "root": "Glitter",
+      "forms": {
+        "noun": {
+          "w": "glitter",
+          "p": "গ্লিটার",
+          "m": "ঝলক"
+        },
+        "verb": {
+          "w": "glitter",
+          "p": "গ্লিটার",
+          "m": "জ্বলজ্বল করা"
+        },
+        "adj": {
+          "w": "glittering",
+          "p": "গ্লিটারিং",
+          "m": "চকচকে"
+        },
+        "adv": {
+          "w": "glitteringly",
+          "p": "গ্লিটারিংলি",
+          "m": "উজ্জ্বলভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "All that glitters is not gold.",
+          "bn": "চকচক করলেই সোনা হয় না।"
+        },
+        {
+          "en": "She wore a glittering dress to the party.",
+          "bn": "সে পার্টিতে একটি চকচকে পোশাক পরেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Govern",
+      "forms": {
+        "noun": {
+          "w": "government",
+          "p": "গভর্নমেন্ট",
+          "m": "সরকার"
+        },
+        "verb": {
+          "w": "govern",
+          "p": "গভর্ন",
+          "m": "শাসন করা"
+        },
+        "adj": {
+          "w": "governmental",
+          "p": "গভর্নমেন্টাল",
+          "m": "সরকারি"
+        },
+        "adv": null
+      },
+      "examples": [
+        {
+          "en": "The leader promises to govern the nation fairly.",
+          "bn": "নেতা ন্যায়সঙ্গতভাবে দেশ শাসনের প্রতিশ্রুতি দিয়েছেন।"
+        },
+        {
+          "en": "The new government policy was announced yesterday.",
+          "bn": "গতকাল নতুন সরকারি নীতি ঘোষণা করা হয়েছে।"
+        }
+      ]
+    },
+    {
+      "root": "Generate",
+      "forms": {
+        "noun": {
+          "w": "generation",
+          "p": "জেনারেশন",
+          "m": "প্রজন্ম / উৎপাদন"
+        },
+        "verb": {
+          "w": "generate",
+          "p": "জেনারেট",
+          "m": "উৎপন্ন করা"
+        },
+        "adj": {
+          "w": "generative",
+          "p": "জেনারেটিভ",
+          "m": "উৎপাদনক্ষম"
+        },
+        "adv": null
+      },
+      "examples": [
+        {
+          "en": "Solar panels generate electricity from sunlight.",
+          "bn": "সৌর প্যানেল সূর্যালোক থেকে বিদ্যুৎ উৎপন্ন করে।"
+        },
+        {
+          "en": "This tool is useful for the new generation.",
+          "bn": "এই সরঞ্জামটি নতুন প্রজন্মের জন্য দরকারী।"
+        }
+      ]
+    },
+    {
+      "root": "Gratify",
+      "forms": {
+        "noun": {
+          "w": "gratification",
+          "p": "গ্র্যাটিফিকেশন",
+          "m": "পরিতৃপ্তি / সন্তুষ্টি"
+        },
+        "verb": {
+          "w": "gratify",
+          "p": "গ্র্যাটিফাই",
+          "m": "সন্তুষ্ট করা"
+        },
+        "adj": {
+          "w": "gratifying",
+          "p": "গ্র্যাটিফাইং",
+          "m": "সন্তোষজনক"
+        },
+        "adv": {
+          "w": "gratifyingly",
+          "p": "গ্র্যাটিফাইংলি",
+          "m": "সন্তোষজনকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "It was a gratifying result for the entire team.",
+          "bn": "পুরো দলের জন্য এটি একটি সন্তোষজনক ফলাফল ছিল।"
+        },
+        {
+          "en": "She felt great gratification after completing the project.",
+          "bn": "প্রকল্পটি সম্পন্ন করার পর সে দারুণ সন্তুষ্টি অনুভব করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Guard",
+      "forms": {
+        "noun": {
+          "w": "guard",
+          "p": "গার্ড",
+          "m": "প্রহরী / পাহারা"
+        },
+        "verb": {
+          "w": "guard",
+          "p": "গার্ড",
+          "m": "পাহারা দেওয়া"
+        },
+        "adj": {
+          "w": "guarded",
+          "p": "গার্ডেড",
+          "m": "সতর্ক"
+        },
+        "adv": {
+          "w": "guardedly",
+          "p": "গার্ডেডলি",
+          "m": "সতর্কতার সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The security guard checked my identity card.",
+          "bn": "নিরাপত্তা প্রহরী আমার পরিচয়পত্র পরীক্ষা করেছিলেন।"
+        },
+        {
+          "en": "He responded to the personal questions guardedly.",
+          "bn": "সে ব্যক্তিগত প্রশ্নগুলোর উত্তর সতর্কতার সাথে দিয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "General",
+      "forms": {
+        "noun": {
+          "w": "generalization",
+          "p": "জেনারেলাইজেশন",
+          "m": "সাধারণীকরণ"
+        },
+        "verb": {
+          "w": "generalize",
+          "p": "জেনারেলাইজ",
+          "m": "সাধারণীকরণ করা"
+        },
+        "adj": {
+          "w": "general",
+          "p": "জেনারেল",
+          "m": "সাধারণ"
+        },
+        "adv": {
+          "w": "generally",
+          "p": "জেনারেলি",
+          "m": "সাধারণত"
+        }
+      },
+      "examples": [
+        {
+          "en": "I generally wake up early in the morning.",
+          "bn": "আমি সাধারণত খুব সকালে ঘুম থেকে উঠি।"
+        },
+        {
+          "en": "It is a general rule that everyone must follow.",
+          "bn": "এটি একটি সাধারণ নিয়ম যা সবার মেনে চলা উচিত।"
+        }
+      ]
+    }
+  ],
+  "H": [
+    {
+      "root": "Harm",
+      "forms": {
+        "noun": {
+          "w": "harm",
+          "p": "হার্ম",
+          "m": "ক্ষতি"
+        },
+        "verb": {
+          "w": "harm",
+          "p": "হার্ম",
+          "m": "ক্ষতি করা"
+        },
+        "adj": {
+          "w": "harmful",
+          "p": "হার্মফুল",
+          "m": "ক্ষতিকর"
+        },
+        "adv": {
+          "w": "harmfully",
+          "p": "হার্মফুলি",
+          "m": "ক্ষতিকরভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Smoking causes serious harm to health.",
+          "bn": "ধূমপান স্বাস্থ্যের মারাত্মক ক্ষতি করে।"
+        },
+        {
+          "en": "Plastic bags are harmful to the environment.",
+          "bn": "প্লাস্টিকের ব্যাগ পরিবেশের জন্য ক্ষতিকর।"
+        }
+      ]
+    },
+    {
+      "root": "Help",
+      "forms": {
+        "noun": {
+          "w": "help",
+          "p": "হেল্প",
+          "m": "সাহায্য"
+        },
+        "verb": {
+          "w": "help",
+          "p": "হেল্প",
+          "m": "সাহায্য করা"
+        },
+        "adj": {
+          "w": "helpful",
+          "p": "হেল্পফুল",
+          "m": "সহায়ক"
+        },
+        "adv": {
+          "w": "helpfully",
+          "p": "হেল্পফুলি",
+          "m": "সহায়কভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Thank you for your help.",
+          "bn": "আপনার সাহায্যের জন্য ধন্যবাদ।"
+        },
+        {
+          "en": "She helpfully guided us through the city.",
+          "bn": "সে সহায়কভাবে আমাদের শহরটি ঘুরে দেখিয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Hope",
+      "forms": {
+        "noun": {
+          "w": "hope",
+          "p": "হোপ",
+          "m": "আশা"
+        },
+        "verb": {
+          "w": "hope",
+          "p": "হোপ",
+          "m": "আশা করা"
+        },
+        "adj": {
+          "w": "hopeful",
+          "p": "হোপফুল",
+          "m": "আশাবাদী"
+        },
+        "adv": {
+          "w": "hopefully",
+          "p": "হোপফুলি",
+          "m": "আশা করা যায় এমনভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Never lose hope in difficult times.",
+          "bn": "কঠিন সময়ে কখনও আশা হারাবেন না।"
+        },
+        {
+          "en": "We are hopeful about the exam results.",
+          "bn": "আমরা পরীক্ষার ফলাফল নিয়ে আশাবাদী।"
+        }
+      ]
+    },
+    {
+      "root": "Heal",
+      "forms": {
+        "noun": {
+          "w": "health",
+          "p": "হেলথ",
+          "m": "স্বাস্থ্য"
+        },
+        "verb": {
+          "w": "heal",
+          "p": "হিল",
+          "m": "নিরাময় হওয়া"
+        },
+        "adj": {
+          "w": "healthy",
+          "p": "হেলদি",
+          "m": "স্বাস্থ্যকর"
+        },
+        "adv": {
+          "w": "healthily",
+          "p": "হেলদিলি",
+          "m": "স্বাস্থ্যকরভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Good food is necessary for health.",
+          "bn": "ভালো স্বাস্থ্যের জন্য ভালো খাবার প্রয়োজন।"
+        },
+        {
+          "en": "The wound took a few weeks to heal.",
+          "bn": "ক্ষতটি নিরাময় হতে কয়েক সপ্তাহ সময় লেগেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Honor",
+      "forms": {
+        "noun": {
+          "w": "honor",
+          "p": "অনার",
+          "m": "সম্মান"
+        },
+        "verb": {
+          "w": "honor",
+          "p": "অনার",
+          "m": "সম্মান করা"
+        },
+        "adj": {
+          "w": "honorable",
+          "p": "অনারেবল",
+          "m": "সম্মানীয়"
+        },
+        "adv": {
+          "w": "honorably",
+          "p": "অনারেবলি",
+          "m": "সম্মানজনকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "It is an honor to meet you.",
+          "bn": "আপনার সাথে দেখা হওয়া একটি সম্মানের বিষয়।"
+        },
+        {
+          "en": "He acted honorably in that situation.",
+          "bn": "সে সেই পরিস্থিতিতে সম্মানজনকভাবে কাজ করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Hesitate",
+      "forms": {
+        "noun": {
+          "w": "hesitation",
+          "p": "হেজিটেশন",
+          "m": "দ্বিধাবোধ"
+        },
+        "verb": {
+          "w": "hesitate",
+          "p": "হেজিটেট",
+          "m": "দ্বিধা করা"
+        },
+        "adj": {
+          "w": "hesitant",
+          "p": "হেজিটেন্ট",
+          "m": "দ্বিধাগ্রস্ত"
+        },
+        "adv": {
+          "w": "hesitantly",
+          "p": "হেজিটেন্টলি",
+          "m": "দ্বিধাভরে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Do not hesitate to ask any questions.",
+          "bn": "কোনো প্রশ্ন জিজ্ঞাসা করতে দ্বিধা করবেন না।"
+        },
+        {
+          "en": "She answered the question hesitantly.",
+          "bn": "সে দ্বিধাভরে প্রশ্নটির উত্তর দিয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Habit",
+      "forms": {
+        "noun": {
+          "w": "habit",
+          "p": "হ্যাবিট",
+          "m": "অভ্যাস"
+        },
+        "verb": {
+          "w": "habituate",
+          "p": "হ্যাবিচুয়েট",
+          "m": "অভ্যস্ত করা"
+        },
+        "adj": {
+          "w": "habitual",
+          "p": "হ্যাবিচুয়াল",
+          "m": "অভ্যাসগত"
+        },
+        "adv": {
+          "w": "habitually",
+          "p": "হ্যাবিচুয়ালি",
+          "m": "অভ্যাসবশত"
+        }
+      },
+      "examples": [
+        {
+          "en": "Reading books every day is a good habit.",
+          "bn": "প্রতিদিন বই পড়া একটি ভালো অভ্যাস।"
+        },
+        {
+          "en": "He habitually arrives early at the office.",
+          "bn": "সে অভ্যাসবশত অফিসে আগেই পৌঁছায়।"
+        }
+      ]
+    },
+    {
+      "root": "Harmony",
+      "forms": {
+        "noun": {
+          "w": "harmony",
+          "p": "হারমনি",
+          "m": "সম্প্রীতি"
+        },
+        "verb": {
+          "w": "harmonize",
+          "p": "হারমোনাইজ",
+          "m": "মেলবন্ধন ঘটানো"
+        },
+        "adj": {
+          "w": "harmonious",
+          "p": "হারমোনিয়াস",
+          "m": "শান্তিপূর্ণ"
+        },
+        "adv": {
+          "w": "harmoniously",
+          "p": "হারমোনিয়াসলি",
+          "m": "শান্তিপূর্ণভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "They live together in peace and harmony.",
+          "bn": "তারা শান্তি ও সম্প্রীতিতে একসাথে বসবাস করে।"
+        },
+        {
+          "en": "The team worked harmoniously to finish the project.",
+          "bn": "প্রকল্পটি শেষ করতে দলটি শান্তিপূর্ণভাবে কাজ করেছে।"
+        }
+      ]
+    },
+    {
+      "root": "Hazard",
+      "forms": {
+        "noun": {
+          "w": "hazard",
+          "p": "হাজার্ড",
+          "m": "ঝুঁকি"
+        },
+        "verb": {
+          "w": "hazard",
+          "p": "হাজার্ড",
+          "m": "ঝুঁকি নেওয়া"
+        },
+        "adj": {
+          "w": "hazardous",
+          "p": "হাজার্ডাস",
+          "m": "বিপজ্জনক"
+        },
+        "adv": {
+          "w": "hazardously",
+          "p": "হাজার্ডাসলি",
+          "m": "বিপজ্জনকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Smoking is a serious health hazard.",
+          "bn": "ধূমপান স্বাস্থ্যের জন্য একটি গুরুতর ঝুঁকি।"
+        },
+        {
+          "en": "The waste was dumped hazardously near the river.",
+          "bn": "বর্জ্যটি নদীর কাছে বিপজ্জনকভাবে ফেলা হয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Humor",
+      "forms": {
+        "noun": {
+          "w": "humor",
+          "p": "হিউমার",
+          "m": "হাস্যরস"
+        },
+        "verb": {
+          "w": "humor",
+          "p": "হিউমার",
+          "m": "মন জুগিয়ে চলা"
+        },
+        "adj": {
+          "w": "humorous",
+          "p": "হিউমারাস",
+          "m": "রসময়"
+        },
+        "adv": {
+          "w": "humorously",
+          "p": "হিউমারাসলি",
+          "m": "রসাত্মকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He has a great sense of humor.",
+          "bn": "তার দারুণ হাস্যরসবোধ আছে।"
+        },
+        {
+          "en": "She described the incident humorously.",
+          "bn": "সে ঘটনাটি রসাত্মকভাবে বর্ণনা করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Hypothesis",
+      "forms": {
+        "noun": {
+          "w": "hypothesis",
+          "p": "হাইপোথিসিস",
+          "m": "অনুমান"
+        },
+        "verb": {
+          "w": "hypothesize",
+          "p": "হাইপোথিসাইজ",
+          "m": "অনুমান করা"
+        },
+        "adj": {
+          "w": "hypothetical",
+          "p": "হাইপোথেটিক্যাল",
+          "m": "অনুমাননির্ভর"
+        },
+        "adv": {
+          "w": "hypothetically",
+          "p": "হাইপোথেটিক্যালি",
+          "m": "কাল্পনিকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The scientist tested his hypothesis.",
+          "bn": "বিজ্ঞানী তার অনুমান পরীক্ষা করেছিলেন।"
+        },
+        {
+          "en": "Let us speak hypothetically for a moment.",
+          "bn": "আসুন কিছুক্ষণের জন্য কাল্পনিকভাবে কথা বলি।"
+        }
+      ]
+    },
+    {
+      "root": "Horror",
+      "forms": {
+        "noun": {
+          "w": "horror",
+          "p": "হরর",
+          "m": "আতঙ্ক"
+        },
+        "verb": {
+          "w": "horrify",
+          "p": "হরিফাই",
+          "m": "আতঙ্কিত করা"
+        },
+        "adj": {
+          "w": "horrible",
+          "p": "হরিবল",
+          "m": "ভয়ানক"
+        },
+        "adv": {
+          "w": "horribly",
+          "p": "হরিবলি",
+          "m": "ভয়ানকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The news filled everyone with horror.",
+          "bn": "সংবাদটি সবাইকে আতঙ্কে ভরিয়ে দিয়েছিল।"
+        },
+        {
+          "en": "The event went horribly wrong.",
+          "bn": "ঘটনাটি ভয়ানকভাবে ভুল মোড় নিয়েছিল।"
+        }
+      ]
+    }
+  ],
+  "I": [
+    {
+      "root": "Illustrate",
+      "forms": {
+        "noun": {
+          "w": "illustration",
+          "p": "ইলুস্ট্রেশন",
+          "m": "চিত্রায়ন"
+        },
+        "verb": {
+          "w": "illustrate",
+          "p": "ইলুস্ট্রেট",
+          "m": "চিত্রিত করা"
+        },
+        "adj": {
+          "w": "illustrative",
+          "p": "ইলুস্ট্রেটিভ",
+          "m": "ব্যাখ্যামূলক"
+        },
+        "adv": {
+          "w": "illustratively",
+          "p": "ইলুস্ট্রেটিভলি",
+          "m": "উদাহরণস্বরূপ"
+        }
+      },
+      "examples": [
+        {
+          "en": "The book contains a beautiful illustration.",
+          "bn": "বইটিতে একটি সুন্দর চিত্রায়ন রয়েছে।"
+        },
+        {
+          "en": "He used a story to illustrate his point.",
+          "bn": "সে তার বক্তব্য চিত্রিত করতে একটি গল্প ব্যবহার করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Impress",
+      "forms": {
+        "noun": {
+          "w": "impression",
+          "p": "ইমপ্রেশন",
+          "m": "ধারণা"
+        },
+        "verb": {
+          "w": "impress",
+          "p": "ইমপ্রেস",
+          "m": "প্রভাবিত করা"
+        },
+        "adj": {
+          "w": "impressive",
+          "p": "ইমপ্রেসিভ",
+          "m": "চিত্তাকর্ষক"
+        },
+        "adv": {
+          "w": "impressively",
+          "p": "ইমপ্রেসিভলি",
+          "m": "চিত্তাকর্ষকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She made a great impression on the interviewer.",
+          "bn": "সে সাক্ষাৎকারগ্রহীতার ওপর দুর্দান্ত ধারণা তৈরি করেছিল।"
+        },
+        {
+          "en": "The team played impressively well.",
+          "bn": "দলটি চিত্তাকর্ষকভাবে ভালো খেলেছে।"
+        }
+      ]
+    },
+    {
+      "root": "Inform",
+      "forms": {
+        "noun": {
+          "w": "information",
+          "p": "ইনফরমেশন",
+          "m": "তথ্য"
+        },
+        "verb": {
+          "w": "inform",
+          "p": "ইনফর্ম",
+          "m": "জানানো"
+        },
+        "adj": {
+          "w": "informative",
+          "p": "ইনফরমেটিভ",
+          "m": "তথ্যবহুল"
+        },
+        "adv": {
+          "w": "informatively",
+          "p": "ইনফরমেটিভলি",
+          "m": "তথ্যপ্রদায়কভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Please inform me about the updates.",
+          "bn": "দয়া করে আমাকে আপডেটগুলো জানান।"
+        },
+        {
+          "en": "It was a very informative session.",
+          "bn": "এটি একটি খুব তথ্যবহুল অধিবেশন ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Intend",
+      "forms": {
+        "noun": {
+          "w": "intention",
+          "p": "ইনটেনশন",
+          "m": "উদ্দেশ্য"
+        },
+        "verb": {
+          "w": "intend",
+          "p": "ইনটেন্ড",
+          "m": "সংকল্প করা"
+        },
+        "adj": {
+          "w": "intentional",
+          "p": "ইনটেনশনাল",
+          "m": "ইচ্ছাকৃত"
+        },
+        "adv": {
+          "w": "intentionally",
+          "p": "ইনটেনশনালি",
+          "m": "ইচ্ছাকৃতভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "His intention was pure and honest.",
+          "bn": "তার উদ্দেশ্য ছিল পবিত্র ও সৎ।"
+        },
+        {
+          "en": "I did not break the glass intentionally.",
+          "bn": "আমি ইচ্ছাকৃতভাবে গ্লাসটি ভাঙিনি।"
+        }
+      ]
+    },
+    {
+      "root": "Invent",
+      "forms": {
+        "noun": {
+          "w": "invention",
+          "p": "ইনভেনশন",
+          "m": "আবিষ্কার"
+        },
+        "verb": {
+          "w": "invent",
+          "p": "ইনভেন্ট",
+          "m": "আবিষ্কার করা"
+        },
+        "adj": {
+          "w": "inventive",
+          "p": "ইনভেন্টিভ",
+          "m": "উদ্ভাবনী"
+        },
+        "adv": {
+          "w": "inventively",
+          "p": "ইনভেন্টিভলি",
+          "m": "উদ্ভাবনী উপায়ে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The telephone is a great invention.",
+          "bn": "টেলিফোন একটি দুর্দান্ত আবিষ্কার।"
+        },
+        {
+          "en": "She solved the problem inventively.",
+          "bn": "সে সমাধানটি উদ্ভাবনী উপায়ে করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Inspire",
+      "forms": {
+        "noun": {
+          "w": "inspiration",
+          "p": "ইনস্পিরেশন",
+          "m": "অনুপ্রেরণা"
+        },
+        "verb": {
+          "w": "inspire",
+          "p": "ইনস্পায়ার",
+          "m": "অনুপ্রাণিত করা"
+        },
+        "adj": {
+          "w": "inspiring",
+          "p": "ইনস্পায়ারিং",
+          "m": "অনুপ্রেরণাদায়ী"
+        },
+        "adv": {
+          "w": "inspiringly",
+          "p": "ইনস্পায়ারিংলি",
+          "m": "অনুপ্রেরণাদায়িকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Her speech was truly inspiring.",
+          "bn": "তার বক্তব্য সত্যিই অনুপ্রেরণাদায়ী ছিল।"
+        },
+        {
+          "en": "His teacher helped to inspire him.",
+          "bn": "তার শিক্ষক তাকে অনুপ্রাণিত করতে সাহায্য করেছিলেন।"
+        }
+      ]
+    },
+    {
+      "root": "Include",
+      "forms": {
+        "noun": {
+          "w": "inclusion",
+          "p": "ইনক্লুশন",
+          "m": "অন্তর্ভুক্তিকরণ"
+        },
+        "verb": {
+          "w": "include",
+          "p": "ইনক্লুড",
+          "m": "অন্তর্ভুক্ত করা"
+        },
+        "adj": {
+          "w": "inclusive",
+          "p": "ইনক্লুসিভ",
+          "m": "অন্তর্ভুক্তিমূলক"
+        },
+        "adv": {
+          "w": "inclusively",
+          "p": "ইনক্লুসিভলি",
+          "m": "অন্তর্ভুক্তিমূলকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The price includes breakfast.",
+          "bn": "দামের মধ্যে প্রাতরাশ অন্তর্ভুক্ত।"
+        },
+        {
+          "en": "We aim for an inclusive society.",
+          "bn": "আমরা একটি অন্তর্ভুক্তিমূলক সমাজের লক্ষ্য রাখি।"
+        }
+      ]
+    },
+    {
+      "root": "Imagine",
+      "forms": {
+        "noun": {
+          "w": "imagination",
+          "p": "ইমাজিনেশন",
+          "m": "কল্পনা"
+        },
+        "verb": {
+          "w": "imagine",
+          "p": "ইমাজিন",
+          "m": "কল্পনা করা"
+        },
+        "adj": {
+          "w": "imaginative",
+          "p": "ইমাজিনেটিভ",
+          "m": "কল্পনাপ্রবণ"
+        },
+        "adv": {
+          "w": "imaginatively",
+          "p": "ইমাজিনেটিভলি",
+          "m": "কল্পনাপ্রসূতভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Children have active imagination.",
+          "bn": "শিশুদের সক্রিয় কল্পনাশক্তি থাকে।"
+        },
+        {
+          "en": "Can you imagine living on Mars?",
+          "bn": "আপনি কি মঙ্গল গ্রহে বাস করার কথা কল্পনা করতে পারেন?"
+        }
+      ]
+    },
+    {
+      "root": "Indicate",
+      "forms": {
+        "noun": {
+          "w": "indication",
+          "p": "ইন্ডিকেশন",
+          "m": "ইঙ্গিত / নির্দেশ"
+        },
+        "verb": {
+          "w": "indicate",
+          "p": "ইন্ডিকেট",
+          "m": "ইঙ্গিত করা / নির্দেশ করা"
+        },
+        "adj": {
+          "w": "indicative",
+          "p": "ইন্ডিকেটিভ",
+          "m": "সূচক / নির্দেশক"
+        },
+        "adv": {
+          "w": "indicatively",
+          "p": "ইন্ডিকেটিভলি",
+          "m": "ইঙ্গিতপূর্ণভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "A high fever can be an indication of an infection.",
+          "bn": "উচ্চ জ্বর সংক্রমণ বা ইনফেকশনের একটি ইঙ্গিত হতে পারে।"
+        },
+        {
+          "en": "The map indicates the exact location of the hospital.",
+          "bn": "মানচিত্রটি হাসপাতালের সঠিক অবস্থান নির্দেশ করে।"
+        }
+      ]
+    },
+    {
+      "root": "Imitate",
+      "forms": {
+        "noun": {
+          "w": "imitation",
+          "p": "ইমিটেশন",
+          "m": "অনুকরণ"
+        },
+        "verb": {
+          "w": "imitate",
+          "p": "ইমিটেট",
+          "m": "অনুকরণ করা"
+        },
+        "adj": {
+          "w": "imitative",
+          "p": "ইমিটেটিভ",
+          "m": "অনুকরণীয়"
+        },
+        "adv": {
+          "w": "imitatively",
+          "p": "ইমিটেটিভলি",
+          "m": "অনুকরণ করে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Children often imitate their parents' behavior.",
+          "bn": "শিশুরা প্রায়ই তাদের বাবা-মার আচরণ অনুকরণ করে।"
+        },
+        {
+          "en": "The artist created a fine imitation of the masterpiece.",
+          "bn": "শিল্পী মূল চিত্রকর্মের একটি চমৎকার অনুকরণ তৈরি করেছিলেন।"
+        }
+      ]
+    },
+    {
+      "root": "Instruct",
+      "forms": {
+        "noun": {
+          "w": "instruction",
+          "p": "ইনস্ট্রাকশন",
+          "m": "নির্দেশনা / শিক্ষা"
+        },
+        "verb": {
+          "w": "instruct",
+          "p": "ইনস্ট্রাক্ট",
+          "m": "নির্দেশ দেওয়া / শেখানো"
+        },
+        "adj": {
+          "w": "instructive",
+          "p": "ইনস্ট্রাক্টিভ",
+          "m": "শিক্ষণীয়"
+        },
+        "adv": {
+          "w": "instructively",
+          "p": "ইনস্ট্রাক্টিভলি",
+          "m": "শিক্ষণীয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Read the instructions carefully before starting the exam.",
+          "bn": "পরীক্ষা শুরু করার আগে নির্দেশনাগুলো মনোযোগ দিয়ে পড়ুন।"
+        },
+        {
+          "en": "She instructs students in English language and literature.",
+          "bn": "তিনি শিক্ষার্থীদের ইংরেজি ভাষা ও সাহিত্য শেখান।"
+        }
+      ]
+    },
+    {
+      "root": "Intensify",
+      "forms": {
+        "noun": {
+          "w": "intensity",
+          "p": "ইনটেনসিটি",
+          "m": "তীব্রতা"
+        },
+        "verb": {
+          "w": "intensify",
+          "p": "ইনটেনসিফাই",
+          "m": "তীব্র করা / বৃদ্ধি পাওয়া"
+        },
+        "adj": {
+          "w": "intense",
+          "p": "ইনটেনস",
+          "m": "তীব্র / প্রগাঢ়"
+        },
+        "adv": {
+          "w": "intensely",
+          "p": "ইনটেনসলি",
+          "m": "তীব্রভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The heat increased in intensity as the afternoon approached.",
+          "bn": "বিকেল গড়িয়ে আসার সাথে সাথে গরমের তীব্রতা বৃদ্ধি পেয়েছিল।"
+        },
+        {
+          "en": "The cyclone began to intensify near the coastal area.",
+          "bn": "উপকূলীয় এলাকার কাছে ঘূর্ণিঝড়টি তীব্র হতে শুরু করে।"
+        }
+      ]
+    }
+  ],
+  "J": [
+    {
+      "root": "Justice",
+      "forms": {
+        "noun": {
+          "w": "justice",
+          "p": "জাস্টিস",
+          "m": "ন্যায়বিচার"
+        },
+        "verb": null,
+        "adj": {
+          "w": "just",
+          "p": "জাস্ট",
+          "m": "ন্যায্য"
+        },
+        "adv": {
+          "w": "justly",
+          "p": "জাস্টলি",
+          "m": "ন্যায্যভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "We all want justice for the victims.",
+          "bn": "আমরা সবাই ক্ষতিগ্রস্তদের জন্য ন্যায়বিচার চাই।"
+        },
+        {
+          "en": "He fought justly for his rights.",
+          "bn": "সে তার অধিকারের জন্য ন্যায্যভাবে লড়াই করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Judge",
+      "forms": {
+        "noun": {
+          "w": "judgment",
+          "p": "জাজমেন্ট",
+          "m": "বিচার বা রায়"
+        },
+        "verb": {
+          "w": "judge",
+          "p": "জাজ",
+          "m": "বিচার করা"
+        },
+        "adj": {
+          "w": "judgmental",
+          "p": "জাজমেন্টাল",
+          "m": "সমালোচনামূলক"
+        },
+        "adv": {
+          "w": "judgmentally",
+          "p": "জাজমেন্টালি",
+          "m": "সমালোচনামূলকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Don't judge a book by its cover.",
+          "bn": "বাইরের রূপ দেখে কোনো কিছু বিচার কোরো না।"
+        },
+        {
+          "en": "The judge gave his final judgment.",
+          "bn": "বিচারক তাঁর চূড়ান্ত রায় প্রদান করলেন।"
+        }
+      ]
+    },
+    {
+      "root": "Joy",
+      "forms": {
+        "noun": {
+          "w": "joy",
+          "p": "জয়",
+          "m": " আনন্দ"
+        },
+        "verb": null,
+        "adj": {
+          "w": "joyful",
+          "p": "জয়ফুল",
+          "m": "আনন্দদায়ক"
+        },
+        "adv": {
+          "w": "joyfully",
+          "p": "জয়ফুলি",
+          "m": "আনন্দসহকারে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The news brought great joy to everyone.",
+          "bn": "সংবাদটি সবার জন্য দারুণ আনন্দ বয়ে এনেছে।"
+        },
+        {
+          "en": "The children sang joyfully in the park.",
+          "bn": "শিশুরা পার্কে সানন্দে গান গাইছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Join",
+      "forms": {
+        "noun": {
+          "w": "joint",
+          "p": "জয়েন্ট",
+          "m": "সংযোগস্থল"
+        },
+        "verb": {
+          "w": "join",
+          "p": "জয়েন",
+          "m": "যোগদান করা"
+        },
+        "adj": null,
+        "adv": {
+          "w": "jointly",
+          "p": "জয়েন্টলি",
+          "m": "যৌথভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She decided to join the team.",
+          "bn": "সে দলে যোগদান করার সিদ্ধান্ত নিয়েছে।"
+        },
+        {
+          "en": "They made a jointly agreed decision.",
+          "bn": "তারা যৌথভাবে একটি সম্মত সিদ্ধান্ত নিয়েছে।"
+        }
+      ]
+    },
+    {
+      "root": "Jubilation",
+      "forms": {
+        "noun": {
+          "w": "jubilation",
+          "p": "জুবিলেশন",
+          "m": "মহোল্লাস"
+        },
+        "verb": {
+          "w": "jubilate",
+          "p": "জুবিলেট",
+          "m": "উল্লাস করা"
+        },
+        "adj": {
+          "w": "jubilant",
+          "p": "জুবিল্যান্ট",
+          "m": "আনন্দিত"
+        },
+        "adv": {
+          "w": "jubilantly",
+          "p": "জুবিল্যান্টলি",
+          "m": "উল্লাসের সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "There was great jubilation after the victory.",
+          "bn": "বিজয়ের পর সেখানে দারুণ উল্লাস ছিল।"
+        },
+        {
+          "en": "The crowd cheered jubilantly.",
+          "bn": "জনতা উল্লাসের সাথে করতালি দিল।"
+        }
+      ]
+    },
+    {
+      "root": "Justification",
+      "forms": {
+        "noun": {
+          "w": "justification",
+          "p": "জাস্টিফিকেশন",
+          "m": "যৌক্তিকতা"
+        },
+        "verb": {
+          "w": "justify",
+          "p": "জাস্টিফাই",
+          "m": "যৌক্তিকতা প্রমাণ করা"
+        },
+        "adj": {
+          "w": "justifiable",
+          "p": "জাস্টিফায়াবল",
+          "m": "সমর্থনযোগ্য"
+        },
+        "adv": {
+          "w": "justifiably",
+          "p": "জাস্টিফায়াবলি",
+          "m": "সমর্থনযোগ্যভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Can you justify your decision?",
+          "bn": "আপনি কি আপনার সিদ্ধান্তের যৌক্তিকতা প্রমাণ করতে পারেন?"
+        },
+        {
+          "en": "He was justifiably proud of his achievements.",
+          "bn": "সে তার অর্জনের জন্য সঙ্গতভাবেই গর্বিত ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Joke",
+      "forms": {
+        "noun": {
+          "w": "joke",
+          "p": "জোক",
+          "m": "কৌতুক"
+        },
+        "verb": {
+          "w": "joke",
+          "p": "জোক",
+          "m": "কৌতুক করা"
+        },
+        "adj": {
+          "w": "joking",
+          "p": "জোকিং",
+          "m": "রসাত্মক"
+        },
+        "adv": {
+          "w": "jokingly",
+          "p": "জোকিংলি",
+          "m": "মজার ছলে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He told a funny joke at the party.",
+          "bn": "সে অনুষ্ঠানে একটি মজার কৌতুক বলল।"
+        },
+        {
+          "en": "She said it jokingly, but it was true.",
+          "bn": "সে কথাটা মজার ছলে বলেছিল, তবে তা সত্য ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Jeer",
+      "forms": {
+        "noun": {
+          "w": "jeer",
+          "p": "জিয়ার",
+          "m": "বিদ্রূপ"
+        },
+        "verb": {
+          "w": "jeer",
+          "p": "জিয়ার",
+          "m": "বিদ্রূপ করা"
+        },
+        "adj": {
+          "w": "jeering",
+          "p": "জিয়ারিং",
+          "m": "উপহাসমূলক"
+        },
+        "adv": {
+          "w": "jeeringly",
+          "p": "জিয়ারিংলি",
+          "m": "উপহাস করে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The crowd began to jeer at the player.",
+          "bn": "জনতা খেলোয়াড়টিকে বিদ্রূপ করতে শুরু করেছিল।"
+        },
+        {
+          "en": "He spoke jeeringly to his rivals.",
+          "bn": "সে তার প্রতিদ্বন্দ্বীদের সাথে উপহাস করে কথা বলেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Jealousy",
+      "forms": {
+        "noun": {
+          "w": "jealousy",
+          "p": "জেলোসি",
+          "m": "ঈর্ষা"
+        },
+        "verb": null,
+        "adj": {
+          "w": "jealous",
+          "p": "জেল্যাস",
+          "m": "ঈর্ষান্বিত"
+        },
+        "adv": {
+          "w": "jealously",
+          "p": "জেল্যাসলি",
+          "m": "ঈর্ষার সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "His success aroused jealousy among his peers.",
+          "bn": "তার সাফল্য তার সহযোগীদের মধ্যে ঈর্ষা জাগিয়েছিল।"
+        },
+        {
+          "en": "She was jealous of her friend's achievements.",
+          "bn": "সে তার বন্ধুর অর্জনে ঈর্ষান্বিত ছিল।"
+        },
+        {
+          "en": "He guarded his secrets jealously.",
+          "bn": "সে ঈর্ষার সাথে তার গোপনীয়তা রক্ষা করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Juice",
+      "forms": {
+        "noun": {
+          "w": "juice",
+          "p": "জুস",
+          "m": "রস"
+        },
+        "verb": {
+          "w": "juice",
+          "p": "জুস",
+          "m": "রস বের করা"
+        },
+        "adj": {
+          "w": "juicy",
+          "p": "জুসি",
+          "m": "রসালো"
+        },
+        "adv": {
+          "w": "juicily",
+          "p": "জুসিলি",
+          "m": "রসালোভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Fresh orange juice is good for health.",
+          "bn": "তাজা কমলার রস স্বাস্থ্যের জন্য ভালো।"
+        },
+        {
+          "en": "He loves to eat juicy mangoes in summer.",
+          "bn": "সে গ্রীষ্মকালে রসালো আম খেতে ভালোবাসে।"
+        }
+      ]
+    },
+    {
+      "root": "Jovial",
+      "forms": {
+        "noun": {
+          "w": "joviality",
+          "p": "জোভিয়ালিটি",
+          "m": "প্রফুল্লতা"
+        },
+        "verb": null,
+        "adj": {
+          "w": "jovial",
+          "p": "জোভিয়াল",
+          "m": "প্রফুল্ল"
+        },
+        "adv": {
+          "w": "jovially",
+          "p": "জোভিয়ালি",
+          "m": "প্রফুল্লতার সাথে"
+        }
+      },
+      "examples": [
+        {
+          "en": "His jovial nature makes everyone feel comfortable.",
+          "bn": "তার প্রফুল্ল স্বভাব সবাইকে স্বাচ্ছন্দ্য বোধ করায়।"
+        },
+        {
+          "en": "They greeted the guests jovially at the party.",
+          "bn": "তারা অনুষ্ঠানে প্রফুল্লতার সাথে অতিথিদের অভ্যর্থনা জানিয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Jeopardy",
+      "forms": {
+        "noun": {
+          "w": "jeopardy",
+          "p": "জেপার্ডি",
+          "m": "ঝুঁকি বা বিপদ"
+        },
+        "verb": {
+          "w": "jeopardize",
+          "p": "জেপার্ডাইজ",
+          "m": "বিপন্ন করা"
+        },
+        "adj": {
+          "w": "jeopardous",
+          "p": "জেপার্ডাস",
+          "m": "সংকটপূর্ণ"
+        },
+        "adv": null
+      },
+      "examples": [
+        {
+          "en": "His careless action put the project in jeopardy.",
+          "bn": "তার অসাবধান কাজ প্রকল্পটি ঝুঁকিতে ফেলেছিল।"
+        },
+        {
+          "en": "Do not jeopardize your career for small mistakes.",
+          "bn": "ছোট ভুলের জন্য তোমার ক্যারিয়ার বিপন্ন কোরো না।"
+        }
+      ]
+    }
+  ],
+  "M": [
+    {
+      "root": "Memory",
+      "forms": {
+        "noun": {
+          "w": "memory",
+          "p": "মেমোরি",
+          "m": "স্মৃতি"
+        },
+        "verb": {
+          "w": "memorize",
+          "p": "মেমোরাইজ",
+          "m": "মুখস্থ করা"
+        },
+        "adj": {
+          "w": "memorable",
+          "p": "মেমরেবল",
+          "m": "স্মরণীয়"
+        },
+        "adv": {
+          "w": "memorably",
+          "p": "মেমরেবলি",
+          "m": "স্মরণীয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He has a very sharp memory.",
+          "bn": "তার স্মৃতিশক্তি অনেক প্রখর।"
+        },
+        {
+          "en": "She tried to memorize the whole lesson.",
+          "bn": "সে পুরো পাঠটি মুখস্থ করার চেষ্টা করেছিল।"
+        },
+        {
+          "en": "It was a memorable day for all of us.",
+          "bn": "এটি আমাদের সবার জন্য একটি স্মরণীয় দিন ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Motivation",
+      "forms": {
+        "noun": {
+          "w": "motivation",
+          "p": "মোটিভেশন",
+          "m": "প্রেরণা"
+        },
+        "verb": {
+          "w": "motivate",
+          "p": "মোটিভেট",
+          "m": "অনুপ্রাণিত করা"
+        },
+        "adj": {
+          "w": "motivational",
+          "p": "মোটিভেশনাল",
+          "m": "প্রেরণাদায়ক"
+        },
+        "adv": {
+          "w": "motivationally",
+          "p": "মোটিভেশনালি",
+          "m": "প্রেরণাদায়কভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Money is not his only motivation.",
+          "bn": "টাকা তার একমাত্র প্রেরণা নয়।"
+        },
+        {
+          "en": "Teachers always motivate their students.",
+          "bn": "শিক্ষকেরা সর্বদা তাদের শিক্ষার্থীদের অনুপ্রাণিত করেন।"
+        }
+      ]
+    },
+    {
+      "root": "Manage",
+      "forms": {
+        "noun": {
+          "w": "management",
+          "p": "ম্যানেজমেন্ট",
+          "m": "ব্যবস্থাপনা"
+        },
+        "verb": {
+          "w": "manage",
+          "p": "ম্যানেজ",
+          "m": "পরিচালনা করা"
+        },
+        "adj": {
+          "w": "manageable",
+          "p": "ম্যানেজেবল",
+          "m": "নিয়ন্ত্রণযোগ্য"
+        },
+        "adv": {
+          "w": "manageably",
+          "p": "ম্যানেজেবলি",
+          "m": "সহজসাধ্যভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Good management is key to success.",
+          "bn": "ভালো ব্যবস্থাপনা হলো সাফল্যের চাবিকাঠি।"
+        },
+        {
+          "en": "He can manage any difficult situation.",
+          "bn": "সে যেকোনো কঠিন পরিস্থিতি পরিচালনা করতে পারে।"
+        }
+      ]
+    },
+    {
+      "root": "Moderate",
+      "forms": {
+        "noun": {
+          "w": "moderation",
+          "p": "মডারেশন",
+          "m": "সংযম"
+        },
+        "verb": {
+          "w": "moderate",
+          "p": "মডারেট",
+          "m": "নিয়ন্ত্রণ করা"
+        },
+        "adj": {
+          "w": "moderate",
+          "p": "মডারেট",
+          "m": "পরিমিত"
+        },
+        "adv": {
+          "w": "moderately",
+          "p": "মডারেটলি",
+          "m": "মাঝারিভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Practice moderation in everything you do.",
+          "bn": "আপনার করা প্রতিটি কাজে সংযম অনুশীলন করুন।"
+        },
+        {
+          "en": "The test was moderately difficult.",
+          "bn": "পরীক্ষাটি মাঝারি ধরনের কঠিন ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Measure",
+      "forms": {
+        "noun": {
+          "w": "measurement",
+          "p": "মেজারমেন্ট",
+          "m": "পরিমাপ"
+        },
+        "verb": {
+          "w": "measure",
+          "p": "মেজার",
+          "m": "মেপে দেখা"
+        },
+        "adj": {
+          "w": "measurable",
+          "p": "মেজারেবল",
+          "m": "পরিমাপযোগ্য"
+        },
+        "adv": {
+          "w": "measurably",
+          "p": "মেজারেবলি",
+          "m": "লক্ষণীযভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Take exact measurement of the table.",
+          "bn": "টেবিলটির সঠিক পরিমাপ নিন।"
+        },
+        {
+          "en": "There is a measurable improvement in his work.",
+          "bn": "তার কাজে একটি লক্ষণীয় উন্নতি রয়েছে।"
+        }
+      ]
+    },
+    {
+      "root": "Mistake",
+      "forms": {
+        "noun": {
+          "w": "mistake",
+          "p": "মিস্টেক",
+          "m": "ভুল"
+        },
+        "verb": {
+          "w": "mistake",
+          "p": "মিস্টেক",
+          "m": "ভুল বোঝা"
+        },
+        "adj": {
+          "w": "mistaken",
+          "p": "মিস্টেকন",
+          "m": "ভুল ধারণাপ্রাপ্ত"
+        },
+        "adv": {
+          "w": "mistakenly",
+          "p": "মিস্টেকনলি",
+          "m": "ভুলবশত"
+        }
+      },
+      "examples": [
+        {
+          "en": "Don't repeat the same mistake.",
+          "bn": "একই ভুলের পুনরাবৃত্তি করবেন না।"
+        },
+        {
+          "en": "He mistakenly sent the message to me.",
+          "bn": "সে ভুলবশত বার্তাটি আমাকে পাঠিয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Move",
+      "forms": {
+        "noun": {
+          "w": "movement",
+          "p": "মুভমেন্ট",
+          "m": "নড়াচড়া"
+        },
+        "verb": {
+          "w": "move",
+          "p": "মুভ",
+          "m": "সরা"
+        },
+        "adj": {
+          "w": "movable",
+          "p": "মুভেবল",
+          "m": "স্থানান্তরযোগ্য"
+        },
+        "adv": {
+          "w": "movingly",
+          "p": "মুভিংলি",
+          "m": "মর্মস্পর্শীভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The movement of the train was steady.",
+          "bn": "ট্রেনের গতি ছিল স্থির।"
+        },
+        {
+          "en": "She spoke movingly about her life.",
+          "bn": "সে তার জীবন সম্পর্কে অত্যন্ত আবেগঘনভাবে কথা বলেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Modify",
+      "forms": {
+        "noun": {
+          "w": "modification",
+          "p": "মডিফিকেশন",
+          "m": "পরিবর্তন"
+        },
+        "verb": {
+          "w": "modify",
+          "p": "মডিফাই",
+          "m": "সংশোধন করা"
+        },
+        "adj": {
+          "w": "modifiable",
+          "p": "মডিফায়েবেল",
+          "m": "পরিবর্তনযোগ্য"
+        },
+        "adv": null
+      },
+      "examples": [
+        {
+          "en": "The document requires some modification.",
+          "bn": "নথিটির কিছুটা পরিবর্তনের প্রয়োজন।"
+        },
+        {
+          "en": "You need to modify your code slightly.",
+          "bn": "আপনার কোডটি সামান্য সংশোধন করা দরকার।"
+        }
+      ]
+    },
+    {
+      "root": "Magnet",
+      "forms": {
+        "noun": {
+          "w": "magnetism",
+          "p": "ম্যাগনেটিজম",
+          "m": "চৌম্বকত্ব"
+        },
+        "verb": {
+          "w": "magnetize",
+          "p": "ম্যাগনেটাইজ",
+          "m": "চৌম্বকায়িত করা"
+        },
+        "adj": {
+          "w": "magnetic",
+          "p": "ম্যাগনেটিক",
+          "m": "চৌম্বকীয়"
+        },
+        "adv": {
+          "w": "magnetically",
+          "p": "ম্যাগনেটিকালি",
+          "m": "চৌম্বকীয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Her personality has a magnetic charm.",
+          "bn": "তার ব্যক্তিত্বের একটি আকর্ষণীয় চমৎকারিত্ব রয়েছে।"
+        },
+        {
+          "en": "The metal pieces were magnetically attached.",
+          "bn": "ধাতব টুকরোগুলো চৌম্বকীয়ভাবে সংযুক্ত ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Mystery",
+      "forms": {
+        "noun": {
+          "w": "mystery",
+          "p": "মিস্ট্রি",
+          "m": "রহস্য"
+        },
+        "verb": {
+          "w": "mystify",
+          "p": "মিস্ট্রিফাই",
+          "m": "বিভ্রান্ত করা"
+        },
+        "adj": {
+          "w": "mysterious",
+          "p": "মিস্টেরিয়াস",
+          "m": "রহস্যময়"
+        },
+        "adv": {
+          "w": "mysteriously",
+          "p": "মিস্টেরিয়াসলি",
+          "m": "রহস্যজনকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The ancient cave is full of mystery.",
+          "bn": "প্রাচীন গুহাটি রহস্যে ভরপুর।"
+        },
+        {
+          "en": "The lights disappeared mysteriously in the night.",
+          "bn": "আলোগুলো রাতে রহস্যজনকভাবে অদৃশ্য হয়ে গেল।"
+        }
+      ]
+    },
+    {
+      "root": "Method",
+      "forms": {
+        "noun": {
+          "w": "method",
+          "p": "মেথড",
+          "m": "পদ্ধতি"
+        },
+        "verb": {
+          "w": "methodize",
+          "p": "মেথডাইজ",
+          "m": "সুবিন্যস্ত করা"
+        },
+        "adj": {
+          "w": "methodical",
+          "p": "মেথডিক্যাল",
+          "m": "নিয়মানুগ"
+        },
+        "adv": {
+          "w": "methodically",
+          "p": "মেথডিক্যালি",
+          "m": "নিয়মানুগভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "This is an effective method for teaching.",
+          "bn": "এটি শিক্ষাদানের একটি কার্যকর পদ্ধতি।"
+        },
+        {
+          "en": "She planned her daily work methodically.",
+          "bn": "সে তার দৈনন্দিন কাজ নিয়ম মেনে পরিকল্পনা করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Maturity",
+      "forms": {
+        "noun": {
+          "w": "maturity",
+          "p": "ম্যাচিউরিটি",
+          "m": "পরিপক্কতা"
+        },
+        "verb": {
+          "w": "mature",
+          "p": "ম্যাচিওর",
+          "m": "পরিপক্ক হওয়া"
+        },
+        "adj": {
+          "w": "mature",
+          "p": "ম্যাচিওর",
+          "m": "পরিপক্ক"
+        },
+        "adv": {
+          "w": "maturely",
+          "p": "ম্যাচিওরলি",
+          "m": "পরিপক্কভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She handled the crisis with great maturity.",
+          "bn": "সে দারুণ পরিপক্কতার সাথে সংকটটি সামলেছিল।"
+        },
+        {
+          "en": "He responded maturely to the unexpected problem.",
+          "bn": "সে অপ্রত্যাশিত সমস্যাটির উত্তর পরিপক্কভাবে দিয়েছিল।"
+        }
+      ]
+    }
+  ],
+  "N": [
+    {
+      "root": "Nation",
+      "forms": {
+        "noun": {
+          "w": "nation",
+          "p": "নেশন",
+          "m": "জাতি"
+        },
+        "verb": {
+          "w": "nationalize",
+          "p": "ন্যাশনালাইজ",
+          "m": "জাতীয়করণ করা"
+        },
+        "adj": {
+          "w": "national",
+          "p": "ন্যাশনাল",
+          "m": "জাতীয়"
+        },
+        "adv": {
+          "w": "nationally",
+          "p": "ন্যাশনালি",
+          "m": "জাতীয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The entire nation celebrated the victory.",
+          "bn": "পুরো জাতি জয়টি উদযাপন করেছিল।"
+        },
+        {
+          "en": "This product is nationally distributed.",
+          "bn": "এই পণ্যটি জাতীয়ভাবে বণ্টন করা হয়।"
+        }
+      ]
+    },
+    {
+      "root": "Nature",
+      "forms": {
+        "noun": {
+          "w": "nature",
+          "p": "নেচার",
+          "m": "প্রকৃতি"
+        },
+        "verb": {
+          "w": "naturalize",
+          "p": "ন্যাচারালইজ",
+          "m": "প্রাকৃতিকীকরণ করা"
+        },
+        "adj": {
+          "w": "natural",
+          "p": "ন্যাচারাল",
+          "m": "প্রাকৃতিক"
+        },
+        "adv": {
+          "w": "naturally",
+          "p": "ন্যাচারালি",
+          "m": "স্বাভাবিকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "She loves the beauty of nature.",
+          "bn": "সে প্রকৃতির সৌন্দর্য ভালোবাসে।"
+        },
+        {
+          "en": "It is natural to make mistakes.",
+          "bn": "ভুল করা স্বাভাবিক।"
+        }
+      ]
+    },
+    {
+      "root": "Necessity",
+      "forms": {
+        "noun": {
+          "w": "necessity",
+          "p": "নেসেসিটি",
+          "m": "প্রয়োজনীয়তা"
+        },
+        "verb": {
+          "w": "necessitate",
+          "p": "নেসেসিটেট",
+          "m": "অপরিহার্য করা"
+        },
+        "adj": {
+          "w": "necessary",
+          "p": "নেসেসারি",
+          "m": "প্রয়োজনীয়"
+        },
+        "adv": {
+          "w": "necessarily",
+          "p": "নেসেসারিলি",
+          "m": "অবশ্যম্ভাবীভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Food is a basic necessity of life.",
+          "bn": "খাদ্য জীবনের একটি মৌলিক প্রয়োজনীয়তা।"
+        },
+        {
+          "en": "Is it necessary to go there today?",
+          "bn": "আজ সেখানে যাওয়া কি প্রয়োজনীয়?"
+        }
+      ]
+    },
+    {
+      "root": "Neglect",
+      "forms": {
+        "noun": {
+          "w": "neglect",
+          "p": "নিগলেক্ট",
+          "m": "অবহেলা"
+        },
+        "verb": {
+          "w": "neglect",
+          "p": "নিগলেক্ট",
+          "m": "অবহেলা করা"
+        },
+        "adj": {
+          "w": "neglectful",
+          "p": "নিগলেক্টফুল",
+          "m": "অবহেলাকারী"
+        },
+        "adv": {
+          "w": "neglectfully",
+          "p": "নিগলেক্টফুলি",
+          "m": "অবহেল্যাভরে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Do not neglect your duty.",
+          "bn": "তোমার দায়িত্ব অবহেলা করো না।"
+        },
+        {
+          "en": "He acted neglectfully towards his health.",
+          "bn": "সে তার স্বাস্থ্যের প্রতি অবহেলাভরে আচরণ করেছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Nerve",
+      "forms": {
+        "noun": {
+          "w": "nerve",
+          "p": "নার্ভ",
+          "m": "স্নায়ু"
+        },
+        "verb": {
+          "w": "nerve",
+          "p": "নার্ভ",
+          "m": "সাহস জোগানো"
+        },
+        "adj": {
+          "w": "nervous",
+          "p": "নারভাস",
+          "m": "উদ্বিগ্ন"
+        },
+        "adv": {
+          "w": "nervously",
+          "p": "নারভাসলি",
+          "m": "উদ্বিগ্নভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "He felt nervous before the interview.",
+          "bn": "ইন্টারভিউয়ের আগে সে উদ্বিগ্ন বোধ করেছিল।"
+        },
+        {
+          "en": "She glanced at the door nervously.",
+          "bn": "সে উদ্বিগ্নভাবে দরজার দিকে তাকাল।"
+        }
+      ]
+    },
+    {
+      "root": "Notice",
+      "forms": {
+        "noun": {
+          "w": "notice",
+          "p": "নোটিশ",
+          "m": "বিজ্ঞপ্তি"
+        },
+        "verb": {
+          "w": "notice",
+          "p": "নোটিশ",
+          "m": "লক্ষ্য করা"
+        },
+        "adj": {
+          "w": "noticeable",
+          "p": "নোটিসেবল",
+          "m": "লক্ষণীয়"
+        },
+        "adv": {
+          "w": "noticeably",
+          "p": "নোটিসেবলি",
+          "m": "লক্ষণীয়ভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "I did not notice any change in him.",
+          "bn": "আমি তার মধ্যে কোনো পরিবর্তন লক্ষ্য করিনি।"
+        },
+        {
+          "en": "There was a noticeable difference in quality.",
+          "bn": "মানের মধ্যে একটি লক্ষণীয় পার্থক্য ছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Note",
+      "forms": {
+        "noun": {
+          "w": "note",
+          "p": "নোট",
+          "m": "সংক্ষিপ্ত নথি"
+        },
+        "verb": {
+          "w": "note",
+          "p": "নোট",
+          "m": "টুকে রাখা"
+        },
+        "adj": {
+          "w": "notable",
+          "p": "নোটাবল",
+          "m": "উল্লেখযোগ্য"
+        },
+        "adv": {
+          "w": "notably",
+          "p": "নোটাবলি",
+          "m": "বিশেষভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Please note down the key points.",
+          "bn": "অনুগ্রহ করে মূল পয়েন্টগুলো টুকে রাখুন।"
+        },
+        {
+          "en": "He is a notable scholar in our country.",
+          "bn": "তিনি আমাদের দেশের একজন উল্লেখযোগ্য পণ্ডিত।"
+        }
+      ]
+    },
+    {
+      "root": "Normal",
+      "forms": {
+        "noun": {
+          "w": "normality",
+          "p": "নরম্যালিটি",
+          "m": "স্বাভাবিকতা"
+        },
+        "verb": {
+          "w": "normalize",
+          "p": "নরম্যালাইজ",
+          "m": "স্বাভাবিক করা"
+        },
+        "adj": {
+          "w": "normal",
+          "p": "নরম্যাল",
+          "m": "স্বাভাবিক"
+        },
+        "adv": {
+          "w": "normally",
+          "p": "নরম্যালি",
+          "m": "সাধারণত"
+        }
+      },
+      "examples": [
+        {
+          "en": "Everything returned to normal after the break.",
+          "bn": "বিরতির পর সবকিছু স্বাভাবিক অবস্থায় ফিরে এসেছিল।"
+        },
+        {
+          "en": "I normally wake up early in the morning.",
+          "bn": "আমি সাধারণত খুব ভোরে ঘুম থেকে উঠি।"
+        }
+      ]
+    },
+    {
+      "root": "Narration",
+      "forms": {
+        "noun": {
+          "w": "narration",
+          "p": "ন্যারেশন",
+          "m": "বর্ণনা"
+        },
+        "verb": {
+          "w": "narrate",
+          "p": "ন্যারেট",
+          "m": "বর্ণনা করা"
+        },
+        "adj": {
+          "w": "narrative",
+          "p": "ন্যারেটিভ",
+          "m": "বর্ণনামূলক"
+        },
+        "adv": {
+          "w": "narratively",
+          "p": "ন্যারেটিভলি",
+          "m": "বর্ণনামূলকভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "His narration of the story was mesmerizing.",
+          "bn": "গল্পের তার বর্ণনাটি ছিল মন্ত্রমুগ্ধকর।"
+        },
+        {
+          "en": "She agreed to narrate the documentary film.",
+          "bn": "সে প্রামাণ্যচিত্রটি বর্ণনা করতে সম্মত হয়েছিল।"
+        }
+      ]
+    },
+    {
+      "root": "Navigation",
+      "forms": {
+        "noun": {
+          "w": "navigation",
+          "p": "ন্যাভিগেশন",
+          "m": "দিকনির্দেশনা"
+        },
+        "verb": {
+          "w": "navigate",
+          "p": "ন্যাভিগেট",
+          "m": "পথ পরিচালনা করা"
+        },
+        "adj": {
+          "w": "navigational",
+          "p": "ন্যাভিগেশনাল",
+          "m": "দিকনির্দেশনা সংক্রান্ত"
+        },
+        "adv": {
+          "w": "navigationally",
+          "p": "ন্যাভিগেশনালি",
+          "m": "দিকনির্দেশনাগতভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "The captain relied on modern navigation tools.",
+          "bn": "ক্যাপ্টেন আধুনিক দিকনির্দেশনা সরঞ্জামের ওপর নির্ভর করেছিলেন।"
+        },
+        {
+          "en": "It is difficult to navigate through dense fog.",
+          "bn": "ঘন কুয়াশার মধ্য দিয়ে পথ চলা কঠিন।"
+        }
+      ]
+    },
+    {
+      "root": "Number",
+      "forms": {
+        "noun": {
+          "w": "number",
+          "p": "নাম্বার",
+          "m": "সংখ্যা"
+        },
+        "verb": {
+          "w": "number",
+          "p": "নাম্বার",
+          "m": "সংখ্যায় চিহ্নিত করা"
+        },
+        "adj": {
+          "w": "numerical",
+          "p": "নিউমেরিক্যাল",
+          "m": "সংখ্যাসূচক"
+        },
+        "adv": {
+          "w": "numerically",
+          "p": "নিউমেরিক্যালি",
+          "m": "সংখ্যাগতভাবে"
+        }
+      },
+      "examples": [
+        {
+          "en": "Please write down your phone number.",
+          "bn": "দয়া করে আপনার ফোন নম্বরটি লিখুন।"
+        },
+        {
+          "en": "The pages are ordered numerically.",
+          "bn": "পৃষ্ঠাগুলো সংখ্যাগতভাবে সাজানো হয়েছে।"
+        }
+      ]
+    },
+    {
+      "root": "Notification",
+      "forms": {
+        "noun": {
+          "w": "notification",
+          "p": "নোটিফিকেশন",
+          "m": "বিজ্ঞপ্তি"
+        },
+        "verb": {
+          "w": "notify",
+          "p": "নোটিফাই",
+          "m": "বিজ্ঞাপিত করা"
+        },
+        "adj": {
+          "w": "notifiable",
+          "p": "নোটিফাইএবল",
+          "m": "বিজ্ঞাপনীয়"
+        },
+        "adv": null
+      },
+      "examples": [
+        {
+          "en": "I received a notification on my phone.",
+          "bn": "আমি আমার ফোনে একটি বিজ্ঞপ্তি পেয়েছি।"
+        },
+        {
+          "en": "Please notify us if your address changes.",
+          "bn": "আপনার ঠিকানা পরিবর্তন হলে দয়া করে আমাদের জানান।"
+        }
+      ]
+    }
+  ]
+}

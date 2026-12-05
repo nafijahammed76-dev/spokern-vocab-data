@@ -1,0 +1,694 @@
+{
+  "H": [
+    {
+      "word": "Hackneyed",
+      "pos": "adj",
+      "pron": "হ্যাকনিড",
+      "bn": "গতানুগতিক, ক্লিশে",
+      "en_def": "Lacking significance through having been overused.",
+      "syn": [
+        {
+          "w": "banal",
+          "p": "ব্যানাল",
+          "m": "মামুলি"
+        },
+        {
+          "w": "trite",
+          "p": "ট্রাইট",
+          "m": "তুচ্ছ"
+        },
+        {
+          "w": "stale",
+          "p": "স্টেইল",
+          "m": "পুরনো"
+        }
+      ],
+      "ant": [
+        {
+          "w": "original",
+          "p": "অরিজিনাল",
+          "m": "মৌলিক"
+        },
+        {
+          "w": "fresh",
+          "p": "ফ্রেশ",
+          "m": "নতুন"
+        },
+        {
+          "w": "novel",
+          "p": "নভেল",
+          "m": "অভিনব"
+        }
+      ],
+      "ex_en": "The plot of the movie was hackneyed and predictable.",
+      "ex_bn": "সিনেমাটির কাহিনী ছিল গতানুগতিক এবং অনুমানযোগ্য।"
+    },
+    {
+      "word": "Haughty",
+      "pos": "adj",
+      "pron": "হটি",
+      "bn": "অহংকারী, ঔদ্ধত্যপূর্ণ",
+      "en_def": "Arrogantly superior and disdainful.",
+      "syn": [
+        {
+          "w": "arrogant",
+          "p": "অ্যারোগ্যান্ট",
+          "m": "অহংকারী"
+        },
+        {
+          "w": "proud",
+          "p": "প্রাউড",
+          "m": "গর্বিত"
+        },
+        {
+          "w": "conceited",
+          "p": "কনসিটেড",
+          "m": "আত্মম্ভরি"
+        }
+      ],
+      "ant": [
+        {
+          "w": "humble",
+          "p": "হাম্বল",
+          "m": "নম্র"
+        },
+        {
+          "w": "modest",
+          "p": "মডেস্ট",
+          "m": "বিনয়ী"
+        },
+        {
+          "w": "polite",
+          "p": "পোলাইট",
+          "m": "ভদ্র"
+        }
+      ],
+      "ex_en": "Her haughty demeanor alienated all her friends.",
+      "ex_bn": "তার অহংকারী আচরণ তার সব বন্ধুদের দূরে ঠেলে দিয়েছিল।"
+    },
+    {
+      "word": "Hedonist",
+      "pos": "n",
+      "pron": "হেডোনিস্ট",
+      "bn": "সুখবাদী, ভোগবাদী",
+      "en_def": "A person who believes that the pursuit of pleasure is the most important thing in life.",
+      "syn": [
+        {
+          "w": "pleasure-seeker",
+          "p": "প্লেজার-সিকার",
+          "m": "সুখসন্ধানী"
+        },
+        {
+          "w": "sensualist",
+          "p": "সেনসুয়ালিস্ট",
+          "m": "ভোগাসক্ত"
+        },
+        {
+          "w": "sybarite",
+          "p": "সিবারাইট",
+          "m": "বিলাসি"
+        }
+      ],
+      "ant": [
+        {
+          "w": "ascetic",
+          "p": "অ্যাসেটিক",
+          "m": "তপস্বী"
+        },
+        {
+          "w": "puritan",
+          "p": "পিউরিটান",
+          "m": "কঠোর নীতিবাদী"
+        },
+        {
+          "w": "recluse",
+          "p": "রিক্লুস",
+          "m": "নির্জনবাসী"
+        }
+      ],
+      "ex_en": "As a true hedonist, he spent all his money on luxury travels.",
+      "ex_bn": "একজন খাঁটি ভোগবাদী হিসেবে, সে তার সমস্ত টাকা বিলাসবহুল ভ্রমণে ব্যয় করেছিল।"
+    },
+    {
+      "word": "Heinous",
+      "pos": "adj",
+      "pron": "হেইনাস",
+      "bn": "জঘন্য, নৃশংস",
+      "en_def": "Utterly odious or wicked.",
+      "syn": [
+        {
+          "w": "atrocious",
+          "p": "অ্যাট্রোশাস",
+          "m": "অতি নৃশংস"
+        },
+        {
+          "w": "monstrous",
+          "p": "মনস্ট্রাস",
+          "m": "দানবীয়"
+        },
+        {
+          "w": "abominable",
+          "p": "অ্যাবমিনেবল",
+          "m": "ঘৃণ্য"
+        }
+      ],
+      "ant": [
+        {
+          "w": "admirable",
+          "p": "অ্যাডমাইরেবল",
+          "m": "প্রশংসনীয়"
+        },
+        {
+          "w": "virtuous",
+          "p": "ভার্চুয়াস",
+          "m": "গুণী"
+        },
+        {
+          "w": "praiseworthy",
+          "p": "প্রেইজওয়ার্দি",
+          "m": "প্রশংসার্হ"
+        }
+      ],
+      "ex_en": "The criminal was punished for his heinous acts.",
+      "ex_bn": "জঘন্য অপরাধের জন্য অপরাধীকে শাস্তি দেওয়া হয়েছিল।"
+    },
+    {
+      "word": "Heresy",
+      "pos": "n",
+      "pron": "হেরেসি",
+      "bn": "ধর্মমতবিরোধী ধারণা, মতবিরোধ",
+      "en_def": "Belief or opinion contrary to orthodox religious doctrine or accepted wisdom.",
+      "syn": [
+        {
+          "w": "dissent",
+          "p": "ডিসেন্ট",
+          "m": "ভিন্নমত"
+        },
+        {
+          "w": "nonconformity",
+          "p": "ননকনফর্মুটি",
+          "m": "অসামঞ্জস্যতা"
+        },
+        {
+          "w": "blasphemy",
+          "p": "ব্ল্যাসফেমি",
+          "m": "ঈশ্বরনিন্দা"
+        }
+      ],
+      "ant": [
+        {
+          "w": "orthodoxy",
+          "p": "অর্থোডক্সি",
+          "m": "গোঁড়ামি"
+        },
+        {
+          "w": "conformity",
+          "p": "কনফর্মুটি",
+          "m": "আনুগত্য"
+        },
+        {
+          "w": "agreement",
+          "p": "অ্যাগ্রিমেন্ট",
+          "m": "সম্মতি"
+        }
+      ],
+      "ex_en": "Expressing such ideas was once considered heresy.",
+      "ex_bn": "এই ধরনের ধারণা প্রকাশ করা একসময় ধর্মদ্রোহিতা বলে গণ্য হতো।"
+    },
+    {
+      "word": "Heterogeneous",
+      "pos": "adj",
+      "pron": "হেটেরোজিনিয়াস",
+      "bn": "বিষমসত্ত্ব, নানা উপাদানে গঠিত",
+      "en_def": "Diverse in character or content.",
+      "syn": [
+        {
+          "w": "diverse",
+          "p": "ডাইভার্স",
+          "m": "বৈচিত্র্যময়"
+        },
+        {
+          "w": "varied",
+          "p": "ভেরিয়েড",
+          "m": "বিভিন্ন"
+        },
+        {
+          "w": "mixed",
+          "p": "মিক্সড",
+          "m": "মিশ্র"
+        }
+      ],
+      "ant": [
+        {
+          "w": "homogeneous",
+          "p": "হোমোজিনিয়াস",
+          "m": "সমসত্ত্ব"
+        },
+        {
+          "w": "uniform",
+          "p": "ইউনিফর্ম",
+          "m": "একরূপ"
+        },
+        {
+          "w": "identical",
+          "p": "আইডেন্টিক্যাল",
+          "m": "অভিন্ন"
+        }
+      ],
+      "ex_en": "The city has a highly heterogeneous population.",
+      "ex_bn": "শহরটিতে একটি অত্যন্ত বৈচিত্র্যময় জনগোষ্ঠী রয়েছে।"
+    },
+    {
+      "word": "Hierarchy",
+      "pos": "n",
+      "pron": "হায়ারার্কি",
+      "bn": "অনুক্রমিক বিন্যাস, পর্যায়ক্রম",
+      "en_def": "A system in which members of an organization are ranked according to status.",
+      "syn": [
+        {
+          "w": "ranking",
+          "p": "র‍্যাঙ্কিং",
+          "m": "মর্যাদাক্রম"
+        },
+        {
+          "w": "order",
+          "p": "অর্ডার",
+          "m": "বিন্যাস"
+        },
+        {
+          "w": "gradation",
+          "p": "গ্রেডেশন",
+          "m": "পর্যায়ক্রম"
+        }
+      ],
+      "ant": [
+        {
+          "w": "equality",
+          "p": "ইকুয়ালিটি",
+          "m": "সমতা"
+        },
+        {
+          "w": "disorder",
+          "p": "ডিসঅর্ডার",
+          "m": "বিশৃঙ্খলা"
+        },
+        {
+          "w": "anarchy",
+          "p": "অ্যানার্কি",
+          "m": "নৈরাজ্য"
+        }
+      ],
+      "ex_en": "She rose quickly through the corporate hierarchy.",
+      "ex_bn": "সে করপোরেট মর্যাদাক্রমে দ্রুত উন্নতি করেছিল।"
+    },
+    {
+      "word": "Hypothetical",
+      "pos": "adj",
+      "pron": "হাইপোথেটিক্যাল",
+      "bn": "কাল্পনিক, আনুমানিক",
+      "en_def": "Based on or serving as a hypothesis; supposed.",
+      "syn": [
+        {
+          "w": "theoretical",
+          "p": "থিওরেটিক্যাল",
+          "m": "তাত্ত্বিক"
+        },
+        {
+          "w": "speculative",
+          "p": "স্পেকুলেটিভ",
+          "m": "আনুমানিক"
+        },
+        {
+          "w": "assumed",
+          "p": "অ্যাসিউমড",
+          "m": "গৃহীত"
+        }
+      ],
+      "ant": [
+        {
+          "w": "actual",
+          "p": "অ্যাকচুয়াল",
+          "m": "প্রকৃত"
+        },
+        {
+          "w": "real",
+          "p": "রিয়েল",
+          "m": "বাস্তব"
+        },
+        {
+          "w": "proven",
+          "p": "প্রুভেন",
+          "m": "প্রমাণিত"
+        }
+      ],
+      "ex_en": "Let us consider a hypothetical situation to explain the concept.",
+      "ex_bn": "ধারণাটি ব্যাখ্যা করার জন্য আসুন আমরা একটি কাল্পনিক পরিস্থিতি বিবেচনা করি।"
+    }
+  ],
+  "W": [
+    {
+      "word": "Wane",
+      "pos": "v.",
+      "pron": "ওয়েন",
+      "bn": "হ্রাস পাওয়া, কমে যাওয়া",
+      "en_def": "To decrease gradually in size, amount, or intensity.",
+      "syn": [
+        {
+          "w": "decrease",
+          "p": "ডিক্রিজ",
+          "m": "কমে যাওয়া"
+        },
+        {
+          "w": "decline",
+          "p": "ডিক্লাইন",
+          "m": "হ্রাস পাওয়া"
+        },
+        {
+          "w": "diminish",
+          "p": "ডিমিনিশ",
+          "m": "ছোট হওয়া"
+        }
+      ],
+      "ant": [
+        {
+          "w": "increase",
+          "p": "ইনক্রিজ",
+          "m": "বৃদ্ধি পাওয়া"
+        },
+        {
+          "w": "grow",
+          "p": "গ্রো",
+          "m": "বেড়ে ওঠা"
+        },
+        {
+          "w": "wax",
+          "p": "ওয়্যাক্স",
+          "m": "বৃদ্ধি পাওয়া"
+        }
+      ],
+      "ex_en": "His influence began to wane after the scandal.",
+      "ex_bn": "কেলেঙ্কারির পর তার প্রভাব হ্রাস পেতে শুরু করে।"
+    },
+    {
+      "word": "Wary",
+      "pos": "adj.",
+      "pron": "ওয়ারি",
+      "bn": "সতর্ক, হুঁশিয়ার",
+      "en_def": "Feeling or showing caution about possible dangers or problems.",
+      "syn": [
+        {
+          "w": "cautious",
+          "p": "কশাস",
+          "m": "সতর্ক"
+        },
+        {
+          "w": "watchful",
+          "p": "ওয়াচফুল",
+          "m": "দৃষ্টিশীল"
+        },
+        {
+          "w": "vigilant",
+          "p": "ভিজিল্যান্ট",
+          "m": "সজাগ"
+        }
+      ],
+      "ant": [
+        {
+          "w": "careless",
+          "p": "কেয়ারলেস",
+          "m": "অসতর্ক"
+        },
+        {
+          "w": "trustful",
+          "p": "ট্রাস্টফুল",
+          "m": "বিশ্বাসী"
+        },
+        {
+          "w": "unwary",
+          "p": "আনওয়ারি",
+          "m": "অসাবধান"
+        }
+      ],
+      "ex_en": "Be wary of strangers asking for personal information.",
+      "ex_bn": "ব্যক্তিগত তথ্য চাওয়া অপরিচিতদের সম্পর্কে সতর্ক থাকুন।"
+    },
+    {
+      "word": "Whimsical",
+      "pos": "adj.",
+      "pron": "হুইমসিক্যাল",
+      "bn": "খেয়ালি, অদ্ভুত",
+      "en_def": "Playfully quaint or fanciful, especially in an appealing way.",
+      "syn": [
+        {
+          "w": "fanciful",
+          "p": "ফ্যান্সিফুল",
+          "m": "কাল্পনিক"
+        },
+        {
+          "w": "unpredictable",
+          "p": "আনপ্রেডিক্টেবল",
+          "m": "অনিশ্চিত"
+        },
+        {
+          "w": "capricious",
+          "p": "ক্যাপ্রিশাস",
+          "m": "খেয়ালি"
+        }
+      ],
+      "ant": [
+        {
+          "w": "serious",
+          "p": "সিরাস",
+          "m": "গম্ভীর"
+        },
+        {
+          "w": "predictable",
+          "p": "প্রেডিক্টেবল",
+          "m": "অনুমানযোগ্য"
+        },
+        {
+          "w": "pragmatic",
+          "p": "প্রাগম্যাটিক",
+          "m": "বাস্তববাদী"
+        }
+      ],
+      "ex_en": "The book is full of whimsical illustrations.",
+      "ex_bn": "বইটি অদ্ভুত ও কাল্পনিক চিত্রে ভরা।"
+    },
+    {
+      "word": "Wither",
+      "pos": "v.",
+      "pron": "উইদার",
+      "bn": "শুকিয়ে যাওয়া, ম্লান হওয়া",
+      "en_def": "To become dry and shriveled, or to lose energy and vitality.",
+      "syn": [
+        {
+          "w": "wilt",
+          "p": "উইল্ট",
+          "m": "শুকানো"
+        },
+        {
+          "w": "decay",
+          "p": "ডিকে",
+          "m": "ক্ষয় হওয়া"
+        },
+        {
+          "w": "fade",
+          "p": "ফেড",
+          "m": "ম্লান হওয়া"
+        }
+      ],
+      "ant": [
+        {
+          "w": "flourish",
+          "p": "ফ্লারিশ",
+          "m": "সমৃদ্ধ হওয়া"
+        },
+        {
+          "w": "bloom",
+          "p": "ব্লুম",
+          "m": "প্রস্ফুটিত হওয়া"
+        },
+        {
+          "w": "thrive",
+          "p": "থ্রাইভ",
+          "m": "উন্নতি করা"
+        }
+      ],
+      "ex_en": "The plants began to wither without water.",
+      "ex_bn": "জল ছাড়া গাছগুলো শুকিয়ে যেতে লাগল।"
+    },
+    {
+      "word": "Warrant",
+      "pos": "v.",
+      "pron": "ওয়ারেন্ট",
+      "bn": "যুক্তিযুক্ত করা, অনুমোদন দেওয়া",
+      "en_def": "To justify or necessitate a course of action.",
+      "syn": [
+        {
+          "w": "justify",
+          "p": "জাস্টিফাই",
+          "m": "ন্যায়সঙ্গত করা"
+        },
+        {
+          "w": "authorize",
+          "p": "অথরাইজ",
+          "m": "অনুমোদন করা"
+        },
+        {
+          "w": "sanction",
+          "p": "স্যাংশন",
+          "m": "মঞ্জুর করা"
+        }
+      ],
+      "ant": [
+        {
+          "w": "forbid",
+          "p": "ফরবিড",
+          "m": "নিষেধ করা"
+        },
+        {
+          "w": "ban",
+          "p": "ব্যান",
+          "m": "নিষিদ্ধ করা"
+        },
+        {
+          "w": "oppose",
+          "p": "অপোজ",
+          "m": "বিরোধিতা করা"
+        }
+      ],
+      "ex_en": "The situation does not warrant such severe measures.",
+      "ex_bn": "পরিস্থিতি এত কঠোর পদক্ষেপের যুক্তিযুক্ততা দেয় না।"
+    },
+    {
+      "word": "Willful",
+      "pos": "adj.",
+      "pron": "উইলফুল",
+      "bn": "ইচ্ছাকৃত, একগুঁয়ে",
+      "en_def": "Intentional, or stubbornly determined to do what one wants.",
+      "syn": [
+        {
+          "w": "deliberate",
+          "p": "ডেলিবারেট",
+          "m": "ইচ্ছাকৃত"
+        },
+        {
+          "w": "stubborn",
+          "p": "স্টাবর্ন",
+          "m": "একগুঁয়ে"
+        },
+        {
+          "w": "obstinate",
+          "p": "অবস্টিনেট",
+          "m": "জেদি"
+        }
+      ],
+      "ant": [
+        {
+          "w": "compliant",
+          "p": "কমপ্লায়েন্ট",
+          "m": "বাধ্য"
+        },
+        {
+          "w": "accidental",
+          "p": "অ্যাক্সিডেন্টাল",
+          "m": "আকস্মিক"
+        },
+        {
+          "w": "yielding",
+          "p": "ইল্ডিং",
+          "m": "নমনীয়"
+        }
+      ],
+      "ex_en": "She was accused of willful damage to public property.",
+      "ex_bn": "তার বিরুদ্ধে সরকারি সম্পত্তির ইচ্ছাকৃত ক্ষতির অভিযোগ ছিল।"
+    },
+    {
+      "word": "Waver",
+      "pos": "v.",
+      "pron": "ওয়েভার",
+      "bn": "দ্বিধা করা, দোলায়মান হওয়া",
+      "en_def": "To falter or show indecision between different opinions.",
+      "syn": [
+        {
+          "w": "hesitate",
+          "p": "হেজিটেট",
+          "m": "দ্বিধা করা"
+        },
+        {
+          "w": "falter",
+          "p": "ফল্টার",
+          "m": "থমকে যাওয়া"
+        },
+        {
+          "w": "fluctuate",
+          "p": "ফ্লাকচুয়েট",
+          "m": "ওঠানামা করা"
+        }
+      ],
+      "ant": [
+        {
+          "w": "persist",
+          "p": "পারসিস্ট",
+          "m": "লেগে থাকা"
+        },
+        {
+          "w": "decide",
+          "p": "ডিসাইড",
+          "m": "সিদ্ধান্ত নেওয়া"
+        },
+        {
+          "w": "remain",
+          "p": "রিমেইন",
+          "m": "স্থির থাকা"
+        }
+      ],
+      "ex_en": "He did not waver in his commitment to the goal.",
+      "ex_bn": "লক্ষ্যের প্রতি তার প্রতিশ্রুতিতে সে দ্বিধা করেনি।"
+    },
+    {
+      "word": "Wistful",
+      "pos": "adj.",
+      "pron": "উইস্টফুল",
+      "bn": "আকুল, বিষাদগ্রস্ত আকাঙ্ক্ষাপূর্ণ",
+      "en_def": "Having or showing a feeling of vague or regretful longing.",
+      "syn": [
+        {
+          "w": "yearning",
+          "p": "ইয়ার্নিং",
+          "m": "আকুল"
+        },
+        {
+          "w": "pensive",
+          "p": "পেন্সিভ",
+          "m": "চিন্তাশীল"
+        },
+        {
+          "w": "longing",
+          "p": "লংগিং",
+          "m": "আকাঙ্ক্ষাপূর্ণ"
+        }
+      ],
+      "ant": [
+        {
+          "w": "cheerful",
+          "p": "চিয়ারফুল",
+          "m": "আনন্দিত"
+        },
+        {
+          "w": "joyful",
+          "p": "জয়ফুল",
+          "m": "উল্লসিত"
+        },
+        {
+          "w": "satisfied",
+          "p": "স্যাটিসফাইড",
+          "m": "সন্তুষ্ট"
+        }
+      ],
+      "ex_en": "She gave a wistful smile as she looked at old photos.",
+      "ex_bn": "পুরানো ছবিগুলোর দিকে তাকিয়ে সে একটি আকুল হাসি দিল।"
+    }
+  ]
+}

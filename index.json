@@ -1,0 +1,177 @@
+{
+  "chapters": [
+    {
+      "id": "ch01_daily",
+      "number": 1,
+      "title": "Daily Experiences",
+      "bnTitle": "দৈনন্দিন জীবন",
+      "template": "simple",
+      "targetCount": 80,
+      "topics": [
+        { "slug": "human_body", "title": "Human Body", "bn": "মানবদেহ" },
+        { "slug": "relatives", "title": "Relatives", "bn": "আত্মীয়-স্বজন" },
+        { "slug": "house", "title": "House", "bn": "বাড়িঘর" },
+        { "slug": "food_and_drink", "title": "Food and Drink", "bn": "খাদ্য ও পানীয়" },
+        { "slug": "trees_and_plants", "title": "Trees and Plants", "bn": "গাছপালা" },
+        { "slug": "fruits", "title": "Fruits", "bn": "ফলমূল" },
+        { "slug": "flowers", "title": "Flowers", "bn": "ফুল" },
+        { "slug": "animals", "title": "Animals", "bn": "পশুপাখি ও প্রাণী" },
+        { "slug": "birds", "title": "Birds", "bn": "পাখি" },
+        { "slug": "fishes", "title": "Fishes", "bn": "মাছ" },
+        { "slug": "vegetables", "title": "Vegetables", "bn": "শাকসবজি" },
+        { "slug": "crops_and_spices", "title": "Crops and Spices", "bn": "শস্য ও মশলা" },
+        { "slug": "education", "title": "Education", "bn": "শিক্ষা" },
+        { "slug": "subjects", "title": "Subjects", "bn": "পাঠ্যবিষয়" },
+        { "slug": "household_articles", "title": "Household Articles", "bn": "গৃহস্থালি জিনিসপত্র" },
+        { "slug": "dress_and_ornaments", "title": "Dress and Ornaments", "bn": "পোশাক ও অলংকার" },
+        { "slug": "sports", "title": "Sports", "bn": "খেলাধুলা" },
+        { "slug": "colors", "title": "Colors", "bn": "রং" },
+        { "slug": "natural_objects", "title": "Natural Objects", "bn": "প্রাকৃতিক বস্তু" },
+        { "slug": "profession", "title": "Profession", "bn": "পেশা" },
+        { "slug": "diseases", "title": "Diseases", "bn": "রোগব্যাধি" },
+        { "slug": "vehicles", "title": "Vehicles", "bn": "যানবাহন" },
+        { "slug": "insects", "title": "Insects", "bn": "কীটপতঙ্গ" },
+        { "slug": "metals_and_minerals", "title": "Metals and Minerals", "bn": "ধাতু ও খনিজ" },
+        { "slug": "music", "title": "Music", "bn": "সংগীত ও বাদ্যযন্ত্র" },
+        { "slug": "post_and_telegram", "title": "Post and Telegram", "bn": "ডাক ও যোগাযোগ" },
+        { "slug": "trade_and_commerce", "title": "Trade and Commerce", "bn": "ব্যবসা ও বাণিজ্য" },
+        { "slug": "war_and_defense", "title": "War and Defense", "bn": "যুদ্ধ ও প্রতিরক্ষা" },
+        { "slug": "measurement", "title": "Measurement", "bn": "পরিমাপ" },
+        { "slug": "crime_and_law", "title": "Crime and Law", "bn": "অপরাধ ও আইন" },
+        { "slug": "reptiles", "title": "Reptiles", "bn": "সরীসৃপ" },
+        { "slug": "tools", "title": "Tools", "bn": "যন্ত্রপাতি" },
+        { "slug": "time", "title": "Time", "bn": "সময়" },
+        { "slug": "islamic_vocabulary", "title": "Islamic Vocabulary", "bn": "ইসলামিক শব্দাবলি" }
+      ]
+    },
+    {
+      "id": "ch02_applied",
+      "number": 2,
+      "title": "Applied Learning",
+      "bnTitle": "প্রায়োগিক শব্দভাণ্ডার",
+      "template": "simple",
+      "targetCount": 70,
+      "topics": [
+        { "slug": "language_movement", "title": "Language Movement", "bn": "ভাষা আন্দোলন" },
+        { "slug": "liberation_war", "title": "Liberation War and Independence", "bn": "মুক্তিযুদ্ধ ও স্বাধীনতা" },
+        { "slug": "history", "title": "History", "bn": "ইতিহাস" },
+        { "slug": "culture", "title": "Culture", "bn": "সংস্কৃতি" },
+        { "slug": "education_applied", "title": "Education", "bn": "শিক্ষা ব্যবস্থা" },
+        { "slug": "agriculture", "title": "Agriculture", "bn": "কৃষি" },
+        { "slug": "medical", "title": "Medical", "bn": "চিকিৎসা" },
+        { "slug": "economics", "title": "Economics", "bn": "অর্থনীতি" },
+        { "slug": "trade_commerce_applied", "title": "Trade and Commerce", "bn": "ব্যবসা-বাণিজ্য" },
+        { "slug": "geography", "title": "Geography", "bn": "ভূগোল" },
+        { "slug": "science_technology", "title": "Science and Technology", "bn": "বিজ্ঞান ও প্রযুক্তি" },
+        { "slug": "art_literature", "title": "Art and Literature", "bn": "শিল্প ও সাহিত্য" },
+        { "slug": "banking", "title": "Banking", "bn": "ব্যাংকিং" },
+        { "slug": "communication_system", "title": "Communication System", "bn": "যোগাযোগ ব্যবস্থা" },
+        { "slug": "infrastructure", "title": "Infrastructure", "bn": "অবকাঠামো" },
+        { "slug": "world_heritage", "title": "World Heritage", "bn": "বিশ্ব ঐতিহ্য" },
+        { "slug": "weather", "title": "Weather", "bn": "আবহাওয়া" },
+        { "slug": "social_issue", "title": "Social Issue", "bn": "সামাজিক সমস্যা" },
+        { "slug": "gender_equality", "title": "Gender Equality", "bn": "লিঙ্গ সমতা" },
+        { "slug": "women_empowerment", "title": "Women Empowerment", "bn": "নারীর ক্ষমতায়ন" },
+        { "slug": "village_politics", "title": "Village Politics", "bn": "গ্রামীণ রাজনীতি" },
+        { "slug": "climate_change", "title": "Climate Change", "bn": "জলবায়ু পরিবর্তন" },
+        { "slug": "crime_law_applied", "title": "Crime and Law", "bn": "আইন ও বিচার" },
+        { "slug": "constitution", "title": "Constitution", "bn": "সংবিধান" },
+        { "slug": "international_relations", "title": "International Relations", "bn": "আন্তর্জাতিক সম্পর্ক" },
+        { "slug": "world_politics", "title": "World Politics", "bn": "বিশ্ব রাজনীতি" },
+        { "slug": "human_rights", "title": "Human Rights", "bn": "মানবাধিকার" },
+        { "slug": "international_conflicts", "title": "International Conflicts", "bn": "আন্তর্জাতিক সংঘাত" },
+        { "slug": "military_system", "title": "Military System", "bn": "সামরিক ব্যবস্থা" },
+        { "slug": "space_exploration", "title": "Space Exploration", "bn": "মহাকাশ গবেষণা" },
+        { "slug": "entertainment", "title": "Entertainment", "bn": "বিনোদন" },
+        { "slug": "game_and_sports", "title": "Game and Sports", "bn": "খেলাধুলা ও প্রতিযোগিতা" },
+        { "slug": "miscellaneous", "title": "Miscellaneous", "bn": "বিবিধ গুরুত্বপূর্ণ শব্দ" }
+      ]
+    },
+    {
+      "id": "ch03_affixation",
+      "number": 3,
+      "title": "Affixation",
+      "bnTitle": "উপসর্গ ও প্রত্যয়",
+      "template": "affix",
+      "topics": [
+        { "slug": "prefixes", "title": "Common English Prefixes (un-, re-, in-, dis-, pre-, mis-, over-, anti-, sub-, inter-)", "bn": "প্রিফিক্স (Prefix)" },
+        { "slug": "suffixes", "title": "Common English Suffixes (-tion, -ment, -ness, -ful, -less, -able, -ous, -ly, -ize, -ship)", "bn": "সাফিক্স (Suffix)" }
+      ]
+    },
+    {
+      "id": "ch04_progressive",
+      "number": 4,
+      "title": "Progressive Stages",
+      "bnTitle": "ধাপে ধাপে ভোকাবুলারি",
+      "template": "deep",
+      "splitByLetter": true,
+      "perLetter": 22,
+      "topics": [
+        { "slug": "level1_fundamental", "title": "Level 01 Fundamental Essential English Vocabulary (CEFR A2-B1)", "bn": "লেভেল ১ (ফান্ডামেন্টাল)" },
+        { "slug": "level2_standard", "title": "Level 02 Standard Academic & Daily English Vocabulary (CEFR B2)", "bn": "লেভেল ২ (স্ট্যান্ডার্ড)" },
+        { "slug": "level3_ultimate", "title": "Level 03 Ultimate High-Level English Vocabulary (CEFR C1)", "bn": "লেভেল ৩ (আল্টিমেট)" }
+      ]
+    },
+    {
+      "id": "ch05_segmentation",
+      "number": 5,
+      "title": "Word Segmentation",
+      "bnTitle": "শব্দের চারটি রূপ (Noun-Verb-Adj-Adv)",
+      "template": "segmentation",
+      "splitByLetter": true,
+      "perLetter": 12,
+      "topics": [
+        { "slug": "word_forms", "title": "English Word Families with Noun, Verb, Adjective, Adverb derivatives", "bn": "Noun-Verb-Adjective-Adverb" }
+      ]
+    },
+    {
+      "id": "ch06_competitive",
+      "number": 6,
+      "title": "Competitive Edge",
+      "bnTitle": "প্রতিযোগিতামূলক পরীক্ষার শব্দ",
+      "template": "deep",
+      "splitByLetter": true,
+      "perLetter": 15,
+      "topics": [
+        { "slug": "synonyms_focus", "title": "High-Frequency Competitive Exam Synonyms (BCS, Admission, Bank Jobs)", "bn": "সমার্থক শব্দ (Synonyms)" },
+        { "slug": "antonyms_focus", "title": "High-Frequency Competitive Exam Antonyms (BCS, Admission, Bank Jobs)", "bn": "বিপরীত শব্দ (Antonyms)" }
+      ]
+    },
+    {
+      "id": "ch07_advanced",
+      "number": 7,
+      "title": "Advanced Concepts",
+      "bnTitle": "আন্তর্জাতিক পরীক্ষা (GRE/IELTS/SAT)",
+      "template": "deep_advanced",
+      "splitByLetter": true,
+      "perLetter": 15,
+      "topics": [
+        { "slug": "gre_gmat_sat_ielts", "title": "GRE, GMAT, SAT, IELTS, TOEFL High-Frequency Academic Vocabulary", "bn": "GRE / IELTS / SAT / TOEFL" }
+      ]
+    },
+    {
+      "id": "ch08_two_in_one",
+      "number": 8,
+      "title": "Two-in-One Vocabulary",
+      "bnTitle": "যৌগিক শব্দের মজা (A to Z)",
+      "template": "two_in_one",
+      "splitByLetter": true,
+      "perLetter": 15,
+      "topics": [
+        { "slug": "compound_words", "title": "English Compound Words broken into two meaningful root words", "bn": "যৌগিক শব্দ (A to Z)" }
+      ]
+    },
+    {
+      "id": "ch09_word_mystery",
+      "number": 9,
+      "title": "Word Mystery",
+      "bnTitle": "শব্দের রহস্য ও কনফিউজিং শব্দ (A to Z)",
+      "template": "two_in_one",
+      "splitByLetter": true,
+      "perLetter": 10,
+      "topics": [
+        { "slug": "word_mystery", "title": "Interesting English Words with Surprising Root Breakdowns or Hidden Word Patterns", "bn": "ওয়ার্ড মিস্ট্রি (A to Z)" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,812 @@
+[
+  {
+    "affix": "-able",
+    "meaning": "যোগ্য, উপযুক্ত, করার মতো",
+    "words": [
+      {
+        "word": "Acceptable",
+        "pron": "অ্যাকসেপ্টেবল",
+        "bn": "গ্রহণযোগ্য"
+      },
+      {
+        "word": "Adjustable",
+        "pron": "অ্যাডজাস্টেবল",
+        "bn": "সামঞ্জস্যযোগ্য"
+      },
+      {
+        "word": "Avoidable",
+        "pron": "অ্যাভয়েডেবল",
+        "bn": "পরিহারযোগ্য"
+      },
+      {
+        "word": "Comfortable",
+        "pron": "কামফোর্টেবল",
+        "bn": "আরামদায়ক"
+      },
+      {
+        "word": "Payable",
+        "pron": "পেয়েবল",
+        "bn": "পরিশোধযোগ্য"
+      },
+      {
+        "word": "Printable",
+        "pron": "প্রিন্টেবল",
+        "bn": "মুদ্রণযোগ্য"
+      },
+      {
+        "word": "Readable",
+        "pron": "রিডেবল",
+        "bn": "পঠনযোগ্য"
+      },
+      {
+        "word": "Reasonable",
+        "pron": "রিজনেবল",
+        "bn": "যুক্তিসঙ্গত"
+      },
+      {
+        "word": "Renewable",
+        "pron": "রিনিউয়েবল",
+        "bn": "নবায়নযোগ্য"
+      },
+      {
+        "word": "Suitable",
+        "pron": "স্যুটেবল",
+        "bn": "উপযুক্ত"
+      },
+      {
+        "word": "Transferable",
+        "pron": "ট্রান্সফারেবল",
+        "bn": "হস্তান্তরযোগ্য"
+      },
+      {
+        "word": "Understandable",
+        "pron": "আন্ডারস্ট্যান্ডেবল",
+        "bn": "বোধগম্য"
+      },
+      {
+        "word": "Valuable",
+        "pron": "ভ্যালুয়েবল",
+        "bn": "মূল্যবান"
+      },
+      {
+        "word": "Washable",
+        "pron": "ওয়াশেবল",
+        "bn": "ধৌত করার উপযোগী"
+      },
+      {
+        "word": "Workable",
+        "pron": "ওয়ার্কেবল",
+        "bn": "বাস্তবায়নযোগ্য"
+      }
+    ]
+  },
+  {
+    "affix": "-ful",
+    "meaning": "পূর্ণ, যুক্ত, সমৃদ্ধ",
+    "words": [
+      {
+        "word": "Beautiful",
+        "pron": "বিউটিফুল",
+        "bn": "সুন্দর"
+      },
+      {
+        "word": "Careful",
+        "pron": "কেয়ারফুল",
+        "bn": "সতর্ক"
+      },
+      {
+        "word": "Colorful",
+        "pron": "কালারফুল",
+        "bn": "রঙিন"
+      },
+      {
+        "word": "Delightful",
+        "pron": "ডিলাইটফুল",
+        "bn": "আনন্দদায়ক"
+      },
+      {
+        "word": "Faithful",
+        "pron": "ফেইথফুল",
+        "bn": "বিশ্বস্ত"
+      },
+      {
+        "word": "Fearful",
+        "pron": "ফিয়ারফুল",
+        "bn": "ভীত"
+      },
+      {
+        "word": "Helpful",
+        "pron": "হেল্পফুল",
+        "bn": "সহায়ক"
+      },
+      {
+        "word": "Hopeful",
+        "pron": "হোপফুল",
+        "bn": "আশাবাদী"
+      },
+      {
+        "word": "Joyful",
+        "pron": "জয়ফুল",
+        "bn": "আনন্দিত"
+      },
+      {
+        "word": "Painful",
+        "pron": "পেইনফুল",
+        "bn": "যন্ত্রণাদায়ক"
+      },
+      {
+        "word": "Peaceful",
+        "pron": "পিসফুল",
+        "bn": "শান্তিপূর্ণ"
+      },
+      {
+        "word": "Powerful",
+        "pron": "পাওয়ারফুল",
+        "bn": "শক্তিশালী"
+      },
+      {
+        "word": "Successful",
+        "pron": "সাকসেসফুল",
+        "bn": "সফল"
+      },
+      {
+        "word": "Useful",
+        "pron": "ইউজফুল",
+        "bn": "দরকারী"
+      },
+      {
+        "word": "Wonderful",
+        "pron": "ওয়ান্ডারফুল",
+        "bn": "চমৎকার"
+      }
+    ]
+  },
+  {
+    "affix": "-ize",
+    "meaning": "রূপান্তর করা, করা বা বানানো",
+    "words": [
+      {
+        "word": "Apologize",
+        "pron": "অ্যাপোলজাইজ",
+        "bn": "ক্ষমা চাওয়া"
+      },
+      {
+        "word": "Characterize",
+        "pron": "ক্যারাকটারাইজ",
+        "bn": "বৈশিষ্ট্য চিহ্নিত করা"
+      },
+      {
+        "word": "Criticize",
+        "pron": "ক্রিটিসাইজ",
+        "bn": "সমালোচনা করা"
+      },
+      {
+        "word": "Equalize",
+        "pron": "ইকুয়ালাইজ",
+        "bn": "সমান করা"
+      },
+      {
+        "word": "Globalize",
+        "pron": "গ্লোবালাইজ",
+        "bn": "বিশ্বায়ন করা"
+      },
+      {
+        "word": "Humanize",
+        "pron": "হিউম্যানাইজ",
+        "bn": "মানবিক করা"
+      },
+      {
+        "word": "Maximize",
+        "pron": "ম্যাক্সিমাইজ",
+        "bn": "সর্বাধিক করা"
+      },
+      {
+        "word": "Minimize",
+        "pron": "মিনিমাইজ",
+        "bn": "সর্বনিম্ন করা"
+      },
+      {
+        "word": "Modernize",
+        "pron": "মডার্নাইজ",
+        "bn": "আধুনিকীকরণ করা"
+      },
+      {
+        "word": "Organize",
+        "pron": "অর্গানাইজ",
+        "bn": "আয়োজন করা"
+      },
+      {
+        "word": "Realize",
+        "pron": "রিয়ালাইজ",
+        "bn": "উপলব্ধি করা"
+      },
+      {
+        "word": "Recognize",
+        "pron": "রেকগনাইজ",
+        "bn": "স্বীকৃতি দেওয়া"
+      },
+      {
+        "word": "Socialize",
+        "pron": "সোশালাইজ",
+        "bn": "মেলামেশা করা"
+      },
+      {
+        "word": "Summarize",
+        "pron": "সামারাইজ",
+        "bn": "সংক্ষেপ করা"
+      },
+      {
+        "word": "Utilize",
+        "pron": "ইউটিলাইজ",
+        "bn": "ব্যবহার করা"
+      }
+    ]
+  },
+  {
+    "affix": "-less",
+    "meaning": "হীন, মুক্ত, ছাড়া",
+    "words": [
+      {
+        "word": "Careless",
+        "pron": "কেয়ারলেস",
+        "bn": "অসতর্ক"
+      },
+      {
+        "word": "Endless",
+        "pron": "এন্ডলেস",
+        "bn": "অসীম"
+      },
+      {
+        "word": "Fearless",
+        "pron": "ফিয়ারলেস",
+        "bn": "নির্ভীক"
+      },
+      {
+        "word": "Harmless",
+        "pron": "হার্মলেস",
+        "bn": "অক্ষতিকর"
+      },
+      {
+        "word": "Helpless",
+        "pron": "হেল্পলেস",
+        "bn": "অসহায়"
+      },
+      {
+        "word": "Homeless",
+        "pron": "হোমলেস",
+        "bn": "গৃহহীন"
+      },
+      {
+        "word": "Hopeless",
+        "pron": "হোপলেস",
+        "bn": "আশাহীন"
+      },
+      {
+        "word": "Lifeless",
+        "pron": "লাইফলেস",
+        "bn": "প্রাণহীন"
+      },
+      {
+        "word": "Limitless",
+        "pron": "লিমিটলেস",
+        "bn": "সীমাহীন"
+      },
+      {
+        "word": "Meaningless",
+        "pron": "মিনিংলেস",
+        "bn": "অর্থহীন"
+      },
+      {
+        "word": "Painless",
+        "pron": "পেইনলেস",
+        "bn": "যন্ত্রণাহীন"
+      },
+      {
+        "word": "Priceless",
+        "pron": "প্রাইসলেস",
+        "bn": "অমূল্য"
+      },
+      {
+        "word": "Restless",
+        "pron": "রেস্টলেস",
+        "bn": "অস্থির"
+      },
+      {
+        "word": "Speechless",
+        "pron": "স্পিচলেস",
+        "bn": "বাকরুদ্ধ"
+      },
+      {
+        "word": "Useless",
+        "pron": "ইউজলেস",
+        "bn": "অকেজো"
+      }
+    ]
+  },
+  {
+    "affix": "-ly",
+    "meaning": "-ভাবে, -রূপে, নির্দিষ্ট সময় পর পর",
+    "words": [
+      {
+        "word": "Carefully",
+        "pron": "কেয়ারফুলি",
+        "bn": "সতর্কতার সাথে"
+      },
+      {
+        "word": "Easily",
+        "pron": "ইজিলি",
+        "bn": "সহজে"
+      },
+      {
+        "word": "Friendly",
+        "pron": "ফ্রেন্ডলি",
+        "bn": "বন্ধুত্বপূর্ণ"
+      },
+      {
+        "word": "Happily",
+        "pron": "হ্যাপি-লি",
+        "bn": "আনন্দের সাথে"
+      },
+      {
+        "word": "Hardly",
+        "pron": "হার্ডলি",
+        "bn": "কদাচিৎ"
+      },
+      {
+        "word": "Hourly",
+        "pron": "আওয়ারলি",
+        "bn": "প্রতি ঘণ্টায়"
+      },
+      {
+        "word": "Loudly",
+        "pron": "লাউডলি",
+        "bn": "উচ্চস্বরে"
+      },
+      {
+        "word": "Monthly",
+        "pron": "মান্থলি",
+        "bn": "মাসিক"
+      },
+      {
+        "word": "Quickly",
+        "pron": "কুইকলি",
+        "bn": "দ্রুত"
+      },
+      {
+        "word": "Quietly",
+        "pron": "কোয়ায়েটলি",
+        "bn": "শান্তভাবে"
+      },
+      {
+        "word": "Slowly",
+        "pron": "স্লোলি",
+        "bn": "ধীরে ধীরে"
+      },
+      {
+        "word": "Softly",
+        "pron": "সফটলি",
+        "bn": "মৃদুভাবে"
+      },
+      {
+        "word": "Weekly",
+        "pron": "উইকলি",
+        "bn": "সাপ্তাহিক"
+      },
+      {
+        "word": "Wisely",
+        "pron": "ওয়াইজলি",
+        "bn": "বিজ্ঞতার সাথে"
+      },
+      {
+        "word": "Yearly",
+        "pron": "ইয়ারলি",
+        "bn": "বার্ষিক"
+      }
+    ]
+  },
+  {
+    "affix": "-ment",
+    "meaning": "কাজ, অবস্থা, ফলাফল বা মাধ্যম",
+    "words": [
+      {
+        "word": "Agreement",
+        "pron": "এগ্রিমেন্ট",
+        "bn": "চুক্তি"
+      },
+      {
+        "word": "Announcement",
+        "pron": "অ্যানাউন্সমেন্ট",
+        "bn": "ঘোষণা"
+      },
+      {
+        "word": "Appointment",
+        "pron": "অ্যাপয়েন্টমেন্ট",
+        "bn": "সাক্ষাৎকার"
+      },
+      {
+        "word": "Development",
+        "pron": "ডেভেলপমেন্ট",
+        "bn": "উন্নয়ন"
+      },
+      {
+        "word": "Employment",
+        "pron": "এমপ্লয়মেন্ট",
+        "bn": "কর্মসংস্থান"
+      },
+      {
+        "word": "Environment",
+        "pron": "এনভায়রনমেন্ট",
+        "bn": "পরিবেশ"
+      },
+      {
+        "word": "Equipment",
+        "pron": "ইকুইপমেন্ট",
+        "bn": "সরঞ্জাম"
+      },
+      {
+        "word": "Government",
+        "pron": "গভর্নমেন্ট",
+        "bn": "সরকার"
+      },
+      {
+        "word": "Improvement",
+        "pron": "ইম্প্রুভমেন্ট",
+        "bn": "উন্নতি"
+      },
+      {
+        "word": "Investment",
+        "pron": "ইনভেস্টমেন্ট",
+        "bn": "বিনিয়োগ"
+      },
+      {
+        "word": "Management",
+        "pron": "ম্যানেজমেন্ট",
+        "bn": "ব্যবস্থাপনা"
+      },
+      {
+        "word": "Movement",
+        "pron": "মুভমেন্ট",
+        "bn": "আন্দোলন"
+      },
+      {
+        "word": "Payment",
+        "pron": "পেমেন্ট",
+        "bn": "পরিশোধ"
+      },
+      {
+        "word": "Punishment",
+        "pron": "পানিশমেন্ট",
+        "bn": "শাস্তি"
+      },
+      {
+        "word": "Treatment",
+        "pron": "ট্রিটমেন্ট",
+        "bn": "চিকিৎসা"
+      }
+    ]
+  },
+  {
+    "affix": "-ness",
+    "meaning": "অবস্থা, গুণ, ভাব",
+    "words": [
+      {
+        "word": "Awareness",
+        "pron": "অ্যাওয়ারনেস",
+        "bn": "সচেতনতা"
+      },
+      {
+        "word": "Blindness",
+        "pron": "ব্লাইন্ডনেস",
+        "bn": "অন্ধত্ব"
+      },
+      {
+        "word": "Business",
+        "pron": "বিজনেস",
+        "bn": "ব্যবসা"
+      },
+      {
+        "word": "Darkness",
+        "pron": "ডার্কনেস",
+        "bn": "অন্ধকার"
+      },
+      {
+        "word": "Forgiveness",
+        "pron": "ফরগিভনেস",
+        "bn": "ক্ষমা"
+      },
+      {
+        "word": "Happiness",
+        "pron": "হ্যাপি-নেস",
+        "bn": "সুখ"
+      },
+      {
+        "word": "Illness",
+        "pron": "ইলনেস",
+        "bn": "অসুস্থতা"
+      },
+      {
+        "word": "Kindness",
+        "pron": "কাইন্ডনেস",
+        "bn": "দয়া"
+      },
+      {
+        "word": "Loneliness",
+        "pron": "লোনলিনেস",
+        "bn": "একাকীত্ব"
+      },
+      {
+        "word": "Sadness",
+        "pron": "স্যাডনেস",
+        "bn": "দুঃখ"
+      },
+      {
+        "word": "Sickness",
+        "pron": "সিকনেস",
+        "bn": "রোগব্যাধি"
+      },
+      {
+        "word": "Softness",
+        "pron": "সফটনেস",
+        "bn": "কোমলতা"
+      },
+      {
+        "word": "Sweetness",
+        "pron": "সুইটনেস",
+        "bn": "মিষ্টতা"
+      },
+      {
+        "word": "Weakness",
+        "pron": "উইকনেস",
+        "bn": "দুর্বলতা"
+      },
+      {
+        "word": "Wilderness",
+        "pron": "ওয়াইল্ডারনেস",
+        "bn": "প্রান্তর"
+      }
+    ]
+  },
+  {
+    "affix": "-ous",
+    "meaning": "পূর্ণ, বিশিষ্ট, পূর্ণাঙ্গ",
+    "words": [
+      {
+        "word": "Ambitious",
+        "pron": "অ্যাম্বিশাস",
+        "bn": "উচ্চাকাঙ্ক্ষী"
+      },
+      {
+        "word": "Dangerous",
+        "pron": "ডেঞ্জারাস",
+        "bn": "বিপজ্জনক"
+      },
+      {
+        "word": "Famous",
+        "pron": "ফেমাস",
+        "bn": "বিখ্যাত"
+      },
+      {
+        "word": "Generous",
+        "pron": "জেনারাস",
+        "bn": "উদার"
+      },
+      {
+        "word": "Glorious",
+        "pron": "গ্লোরিয়াস",
+        "bn": "গৌরবময়"
+      },
+      {
+        "word": "Mysterious",
+        "pron": "মিস্টেরিয়াস",
+        "bn": "রহস্যময়"
+      },
+      {
+        "word": "Nervous",
+        "pron": "নার্ভাস",
+        "bn": "স্নায়বিক"
+      },
+      {
+        "word": "Numerous",
+        "pron": "নিউমেরাস",
+        "bn": "অসংখ্য"
+      },
+      {
+        "word": "Poisonous",
+        "pron": "পয়জনাস",
+        "bn": "বিষাক্ত"
+      },
+      {
+        "word": "Precious",
+        "pron": "প্রেশাস",
+        "bn": "মূল্যবান"
+      },
+      {
+        "word": "Religious",
+        "pron": "রিলিজিয়াস",
+        "bn": "ধার্মিক"
+      },
+      {
+        "word": "Serious",
+        "pron": "সিরিয়াস",
+        "bn": "গুরুতর"
+      },
+      {
+        "word": "Suspicious",
+        "pron": "সাসপিশাস",
+        "bn": "সন্দেহজনক"
+      },
+      {
+        "word": "Various",
+        "pron": "ভেরিয়াস",
+        "bn": "বিভিন্ন"
+      },
+      {
+        "word": "Victorious",
+        "pron": "ভিক্টোরিয়াস",
+        "bn": "বিজয়ী"
+      }
+    ]
+  },
+  {
+    "affix": "-ship",
+    "meaning": "পদ, অবস্থা, দক্ষতা, সম্পর্ক",
+    "words": [
+      {
+        "word": "Apprenticeship",
+        "pron": "অ্যাপ্রেন্টিসশিপ",
+        "bn": "শিক্ষানবিসি"
+      },
+      {
+        "word": "Championship",
+        "pron": "চ্যাম্পিয়নশিপ",
+        "bn": "চূড়ান্ত প্রতিযোগিতা"
+      },
+      {
+        "word": "Citizenship",
+        "pron": "সিটিজেনশিপ",
+        "bn": "নাগরিকত্ব"
+      },
+      {
+        "word": "Companionship",
+        "pron": "কম্প্যানিয়নশিপ",
+        "bn": "সাহচর্য"
+      },
+      {
+        "word": "Dictatorship",
+        "pron": "ডিক্টেটরশিপ",
+        "bn": "একনায়কত্ব"
+      },
+      {
+        "word": "Fellowship",
+        "pron": "ফেলোশিপ",
+        "bn": "গবেষণা বৃত্তি"
+      },
+      {
+        "word": "Friendship",
+        "pron": "ফ্রেন্ডশিপ",
+        "bn": "বন্ধুত্ব"
+      },
+      {
+        "word": "Hardship",
+        "pron": "হার্ডশিপ",
+        "bn": "কষ্ট"
+      },
+      {
+        "word": "Leadership",
+        "pron": "লিডারশিপ",
+        "bn": "নেতৃত্ব"
+      },
+      {
+        "word": "Membership",
+        "pron": "মেম্বারশিপ",
+        "bn": "সদস্যপদ"
+      },
+      {
+        "word": "Ownership",
+        "pron": "ওনারশিপ",
+        "bn": "মালিকানা"
+      },
+      {
+        "word": "Partnership",
+        "pron": "পার্টনারশিপ",
+        "bn": "অংশীদারিত্ব"
+      },
+      {
+        "word": "Relationship",
+        "pron": "রিলেশনশিপ",
+        "bn": "সম্পর্ক"
+      },
+      {
+        "word": "Scholarship",
+        "pron": "স্কলারশিপ",
+        "bn": "বৃত্তি"
+      },
+      {
+        "word": "Sponsorship",
+        "pron": "স্পন্সরশিপ",
+        "bn": "পৃষ্ঠপোষকতা"
+      }
+    ]
+  },
+  {
+    "affix": "-tion",
+    "meaning": "প্রক্রিয়া, কার্য, অবস্থা",
+    "words": [
+      {
+        "word": "Action",
+        "pron": "অ্যাকশন",
+        "bn": "পদক্ষেপ"
+      },
+      {
+        "word": "Application",
+        "pron": "অ্যাপ্লিকেশন",
+        "bn": "আবেদন"
+      },
+      {
+        "word": "Collection",
+        "pron": "কালেকশন",
+        "bn": "সংগ্রহ"
+      },
+      {
+        "word": "Condition",
+        "pron": "কন্ডিশন",
+        "bn": "শর্ত"
+      },
+      {
+        "word": "Education",
+        "pron": "এডুকেশন",
+        "bn": "শিক্ষা"
+      },
+      {
+        "word": "Emotion",
+        "pron": "ইমোশন",
+        "bn": "আবেগ"
+      },
+      {
+        "word": "Information",
+        "pron": "ইনফরমেশন",
+        "bn": "তথ্য"
+      },
+      {
+        "word": "Nation",
+        "pron": "নেশন",
+        "bn": "জাতি"
+      },
+      {
+        "word": "Operation",
+        "pron": "অপারেশন",
+        "bn": "পরিচালনা"
+      },
+      {
+        "word": "Pollution",
+        "pron": "পল্যুশন",
+        "bn": "দূষণ"
+      },
+      {
+        "word": "Position",
+        "pron": "পজিশন",
+        "bn": "অবস্থান"
+      },
+      {
+        "word": "Question",
+        "pron": "কোশ্চেন",
+        "bn": "প্রশ্ন"
+      },
+      {
+        "word": "Reaction",
+        "pron": "রিয়্যাকশন",
+        "bn": "প্রতিক্রিয়া"
+      },
+      {
+        "word": "Solution",
+        "pron": "সলিউশন",
+        "bn": "সমাধান"
+      },
+      {
+        "word": "Station",
+        "pron": "স্টেশন",
+        "bn": "কেন্দ্র"
+      }
+    ]
+  }
+]
